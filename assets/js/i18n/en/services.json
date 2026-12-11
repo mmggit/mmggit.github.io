@@ -1,0 +1,3608 @@
+[
+  {
+    "id": "advanced-labs",
+    "type": "core",
+    "tabLabel": "Specialty Labs",
+    "href": "advanced-labs",
+    "title": "OVI Labs & Specialty Labs",
+    "lead": "Doctor-ordered clinical diagnostic panels, metagenomic gut mapping, epigenetic longevity testing, and full functional blood chemistry.",
+    "description": "Fatigue, bloating and other symptoms have many possible causes. Our specialized diagnostic panels combine metagenomic stool sequencing, mycotoxin mold screening, epigenetic biological age clocks, and complete Quest Diagnostics blood chemistry - fully interpreted by licensed doctors.",
+    "icon": "fa-flask",
+    "delay": "-6s",
+    "features": [
+      "GI Gut Map Stool Test ($699) - Shotgun Metagenomic Sequencing",
+      "MycoToxin Urine Analysis Panel ($399) - 16 Mold Toxins Screen",
+      "TruAge + TruHealth Epigenetic Age Clocks ($799)",
+      "Comprehensive Quest Hormone ($99), Full Functional ($499) & Infectious Disease ($599) Panels"
+    ],
+    "image": "assets/images/photos/team-group.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "Advanced Lab Testing in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Specialty lab testing in St. Petersburg, FL: GI-MAP, mycotoxin, TruAge epigenetic age and Quest hormone and functional panels, reviewed by a doctor.",
+    "heroHeadline": "OVI Labs &<br><span class=\"text-primary\">Specialty Labs</span>",
+    "heroTitle": "Advanced Lab Testing in St. Petersburg, FL",
+    "heroSubheadline": "Doctor-ordered clinical diagnostic panels, epigenetic longevity testing, and functional medicine biomarkers in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best Lab Panel",
+      "subheadline": "Answer 3 quick questions so our doctors can recommend the right blood test for you.",
+      "step1": {
+        "question": "What is your main reason for getting bloodwork?",
+        "sub": "Pick what you want to check first.",
+        "options": [
+          {
+            "value": "hormone",
+            "icon": "fa-syringe",
+            "title": "Hormones & Energy",
+            "desc": "Want to check testosterone, thyroid, and daily stamina."
+          },
+          {
+            "value": "vitamins",
+            "icon": "fa-apple-alt",
+            "title": "Vitamin & Nutrient Deficiencies",
+            "desc": "Feeling tired, weak immunity, or hair thinning."
+          },
+          {
+            "value": "genetics",
+            "icon": "fa-dna",
+            "title": "MTHFR & Heavy Metals",
+            "desc": "Want to check gene markers, mold, or heavy metal toxicity."
+          }
+        ]
+      },
+      "step2": {
+        "question": "When was your last comprehensive blood test?",
+        "sub": "Helps our doctor choose your panel depth.",
+        "options": [
+          {
+            "value": "recent",
+            "icon": "fa-calendar",
+            "title": "In the last 6 months",
+            "desc": "I have basic recent lab results."
+          },
+          {
+            "value": "old",
+            "icon": "fa-calendar-alt",
+            "title": "Over a year ago / Never",
+            "desc": "I need a complete baseline lab test."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Do you have unexplained symptoms like fatigue or brain fog?",
+        "sub": "Helps our doctor target hidden root causes.",
+        "options": [
+          {
+            "value": "yes",
+            "icon": "fa-triangle-exclamation",
+            "title": "Yes, I Do",
+            "desc": "Normal doctor tests came back 'fine' but I still feel bad."
+          },
+          {
+            "value": "no",
+            "icon": "fa-circle-check",
+            "title": "No, Just Preventative",
+            "desc": "I feel okay but want peak longevity and health data."
+          }
+        ]
+      },
+      "protocols": {
+        "hormone": {
+          "tag": "Recommended Energy Panel",
+          "name": "Total Hormone & Vitality Panel",
+          "peptides": "Full Testosterone + Thyroid + Cortisol Analysis",
+          "icon": "fa-syringe",
+          "desc": "Measures total and free testosterone, thyroid function, cortisol, and energy markers to pinpoint why you feel tired.",
+          "goalModifiers": {
+            "yes": "Targeted to find hidden hormone slumps that basic primary care tests completely miss.",
+            "no": "Great baseline check to keep your hormones balanced as you age."
+          },
+          "social": "Results vary by patient."
+        },
+        "vitamins": {
+          "tag": "Nutrient & Immunity Panel",
+          "name": "Complete Micronutrient & Antioxidant Audit",
+          "peptides": "Intracellular Vitamin & Mineral Testing",
+          "icon": "fa-apple-alt",
+          "desc": "Checks exact vitamin B12, D3, magnesium, and antioxidant levels inside your cells so you take only what you need.",
+          "goalModifiers": {
+            "yes": "Finds cellular vitamin gaps that cause brain fog, sluggishness, and slow recovery.",
+            "no": "Helps build a clean, custom daily vitamin plan tailored strictly to your body."
+          },
+          "social": "89 patients optimized their health with this intracellular audit."
+        },
+        "genetics": {
+          "tag": "Deep Health & Detox Panel",
+          "name": "MTHFR Gene & Toxic Metal Panel",
+          "peptides": "DNA Methylation + Lead/Mercury/Arsenic Screen",
+          "icon": "fa-dna",
+          "desc": "Scans your MTHFR gene variants and tests for toxic heavy metals that disrupt your brain, mood, and heart health.",
+          "goalModifiers": {
+            "yes": "Uncovers hidden genetic or toxic obstacles that prevent traditional treatments from working.",
+            "no": "Advanced longevity test to ensure long-term brain, heart, and liver protection."
+          },
+          "social": "73 patients discovered hidden genetic insights with this panel."
+        }
+      },
+      "timelineMap": {
+        "recent": "3–5 days (Results Review)",
+        "old": "5–7 days (Full Baseline Audit)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Advanced Labs?",
+      "intro": "Our diagnostic panels go far beyond standard annual bloodwork. Supervised by licensed medical doctors, we uncover hidden root causes so you get clear, actionable answers.",
+      "note": "Questions about lab testing? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Told Your Labs Are 'Normal'",
+          "detail": "Adults who feel exhausted or bloated despite primary care doctors saying labs are fine."
+        },
+        {
+          "label": "Tired All Day",
+          "detail": "Anyone struggling with brain fog, midday crashes, low drive, or poor sleep."
+        },
+        {
+          "label": "Family Heart & Gene Risk",
+          "detail": "People wanting MTHFR gene testing, ApoB, or advanced cardiac risk checks."
+        },
+        {
+          "label": "Want Data-Driven Care",
+          "detail": "Anyone starting TRT, weight loss, or peptides who needs accurate starting numbers."
+        },
+        {
+          "label": "Ready for Doctor Review",
+          "detail": "Looking for a 1-on-1 doctor review of every marker with a personalized plan."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Clinical Diagnostic Menu",
+      "sectionHeadline": "OVI Labs & Specialty Labs",
+      "sectionSubheadline": "Doctor-ordered clinical diagnostic panels, epigenetic longevity testing, and functional medicine biomarkers.",
+      "items": [
+        {
+          "icon": "fa-dna",
+          "name": "GI Gut Map Stool Test",
+          "tag": "Microbiome & Gut Genomics",
+          "price": "$699",
+          "method": "Shotgun Metagenomic PCR (28,000+ Species)",
+          "description": "The Gut IQ Profile is a comprehensive stool analysis providing a broad view of overall gut health by combining PCR and genomic sequencing technologies. Metagenomic sequencing analyzes the genetic material of entire microbial communities in a stool sample. This technique, known as shotgun sequencing, randomly and unbiasedly sequences all genetic material, covering over 28,000 microbial species. Unlike targeted approaches, it offers a comprehensive view, revealing previously unknown or unculturable microorganisms. From a simple stool sample, it provides detailed information on the microbiome and biochemical markers related to digestion, inflammation, and intestinal permeability.",
+          "highlights": [
+            "Akkermansia muciniphila",
+            "Faecalibacterium prausnitzii",
+            "Helicobacter pylori & Virulence",
+            "Clostridium difficile Toxins A/B",
+            "Zonulin & Gut Permeability",
+            "Calprotectin & Inflammation",
+            "Candida albicans & Fungal Screen",
+            "Short Chain Fatty Acids (Butyrate)"
+          ],
+          "biomarkers": [
+            "Klebsiella pneumoniae",
+            "Taenia spp.",
+            "Butyrate",
+            "Pancreatic Elastase 1",
+            "Enterobius vermicularis",
+            "Faecalibacterium prausnitzii",
+            "Akkermansia muciniphila",
+            "Cryptosporidium spp.",
+            "Giardia",
+            "Lactobacillus spp.",
+            "Bifidobacterium spp.",
+            "Beta-Glucuronidase",
+            "Trichuris trichiura",
+            "Dientamoeba fragilis",
+            "Ascaris lumbricoides",
+            "Helicobacter pylori",
+            "Necator americanus",
+            "Geotrichum spp.",
+            "Enterotoxigenic E. coli",
+            "H. pylori antibiotic resistance genes",
+            "H. pylori virulence factor vird",
+            "Campylobacter spp.",
+            "Clostridium difficile toxin a",
+            "Clostridium difficile toxin b",
+            "Salmonella spp.",
+            "Shiga-like toxin E. coli stx1",
+            "Shiga-like toxin E. coli stx2",
+            "Steatocrit",
+            "Staphylococcus aureus",
+            "Streptococcus spp.",
+            "Proteus mirabilis",
+            "Firmicutes/bacteroidetes ratio",
+            "Firmicutes",
+            "Blastocystis hominis",
+            "Bacteroidetes",
+            "Secretory IgA",
+            "Norovirus GI/GII",
+            "Entamoeba histolytica",
+            "Adenovirus 40/41",
+            "H. pylori virulence factor oipa",
+            "H. pylori virulence factor virb",
+            "Rhodotorula spp.",
+            "Citrobacter freundii",
+            "Pseudomonas aeruginosa",
+            "Enterococcus faecium",
+            "Enterococcus faecalis",
+            "Bacteroides fragilis",
+            "H. pylori virulence factor vaca",
+            "H. pylori virulence factor icea",
+            "H. pylori virulence factor dupa",
+            "H. pylori virulence factor caga",
+            "H. pylori virulence factor baba",
+            "Zonulin",
+            "Acetate",
+            "Propionate",
+            "Valerate",
+            "Mucus",
+            "Rotavirus A",
+            "Acinetobacter junii",
+            "Actinobacteria",
+            "Mycoplasma hominis",
+            "Proteobacteria",
+            "Streptococcus salivarius",
+            "Yersinia spp.",
+            "Vibrio spp.",
+            "Aeromonas spp.",
+            "Enterobacter cloacae",
+            "Streptococcus agalactiae",
+            "Pediococcus acidilactici",
+            "Escherichia coli",
+            "Calprotectin, Stool",
+            "Prevotella/Bacteroides Ratio",
+            "Occult Blood, Stool",
+            "pH, Stool",
+            "Streptococcus thermophilus",
+            "Bifidobacterium longum",
+            "Cyclospora cayetanensis",
+            "Desulfovibrio piger",
+            "Methanobrevibacter smithii",
+            "Oxalobacter formigenes",
+            "Candida albicans",
+            "Abiotrophia defectiva",
+            "Acinetobacter baumannii",
+            "Acinetobacter haemolyticus",
+            "Aging Factors (Oxidative Stress)",
+            "Ammonia Production",
+            "Ancylostoma spp.",
+            "Astrovirus",
+            "Bacteroides caccae",
+            "Bacteroides thetaiotaomicron",
+            "Bacteroides uniformis",
+            "Beneficial Short Chain Fatty Acids",
+            "Bifidobacterium adolescentis",
+            "Bifidobacterium animalis",
+            "Bifidobacterium bifidum",
+            "Bifidobacterium breve",
+            "Bifidobacterium pseudolongum",
+            "Bilophila wadsworthia",
+            "Blastocystis hominis subtype 1",
+            "Blastocystis hominis subtype 2",
+            "Blastocystis hominis subtype 3",
+            "Blastocystis hominis subtype 4",
+            "Blastocystis hominis subtype 5",
+            "Blastocystis hominis subtype 6",
+            "Blastocystis hominis subtype 7",
+            "Blastocystis hominis subtype 8",
+            "Blastocystis hominis subtype 9",
+            "Branched Chain Amino Acid Production",
+            "Candida dubliniensis",
+            "Candida famata",
+            "Candida glabrata",
+            "Candida guilliermondii",
+            "Candida intermedia",
+            "Candida kefyr",
+            "Candida krusei",
+            "Candida lambica",
+            "Candida lipolytica",
+            "Candida lusitaniae",
+            "Candida parapsilosis",
+            "Candida tropicalis",
+            "Carbohydrate Metabolism",
+            "Citrobacter koseri",
+            "Citrobacter youngae",
+            "Clostridium butyricum",
+            "Clostridium difficile, Hypervirulent",
+            "Colon Cancer Risk",
+            "Corynebacterium urealyticum",
+            "Crohn's Disease Risk",
+            "Enteroaggregative E.coli",
+            "Enterococcus casseliflavus",
+            "Enterococcus gallinarum",
+            "Enterocytozoon spp.",
+            "Enteropathogenic E. coli",
+            "Euryarchaeota",
+            "Fatty Liver Risk",
+            "Fusobacterium nucleatum",
+            "Fusobacterium nucleatum/Faecalibacterium prausnitzii Ratio",
+            "Fusobacterium ulcerans",
+            "Gram-Positive/Gram-Negative Ratio",
+            "Histamine Production",
+            "Hymenolepis spp.",
+            "Indolepropionic Acid (IPA) Production",
+            "Iron & Other Ion Metabolism",
+            "Klebsiella oxytoca",
+            "Lactobacillus acidophilus",
+            "Lactobacillus crispatus",
+            "Lactobacillus delbrueckii",
+            "Lactobacillus fermentum",
+            "Lactobacillus gasseri",
+            "Lactobacillus helveticus",
+            "Lactobacillus johnsonii",
+            "Lactobacillus paracasei",
+            "Lactobacillus plantarum",
+            "Lactobacillus reuteri",
+            "Lactobacillus rhamnosus",
+            "Lactobacillus salivarius",
+            "Lactococcus lactis",
+            "Lipid Metabolism",
+            "Lipopolysaccharides (LPS) Production",
+            "Morganella morganii",
+            "Pediococcus pentosaceus",
+            "Phocaeicola vulgatus",
+            "Prevotella amnii",
+            "Prevotella bivia",
+            "Prevotella melaninogenica",
+            "Protein & Other Energy Metabolism",
+            "Proteobacteria/Actinobacteria Ratio",
+            "Providencia rettgeri",
+            "Pseudoflavonifractor capillosus",
+            "Roseburia hominis",
+            "Roseburia intestinalis",
+            "Roseburia inulinivorans",
+            "Saccharomyces cerevisiae",
+            "Sapovirus",
+            "Shannon Diversity Index",
+            "Simpson Diversity Index",
+            "Stool Color",
+            "Stool Form",
+            "Streptococcus anginosus",
+            "Streptococcus dysgalactiae",
+            "Streptococcus mutans",
+            "Streptococcus pyogenes",
+            "Streptococcus suis",
+            "Strongyloides spp.",
+            "Sulfate Production",
+            "Transglutaminase IgA",
+            "Trimethylamine (TMA) Production",
+            "Type 2 Diabetes Risk",
+            "Ulcerative Colitis Risk",
+            "Veillonella parvula",
+            "Verrucomicrobia"
+          ]
+        },
+        {
+          "icon": "fa-biohazard",
+          "name": "MycoToxin Urine Analysis Panel",
+          "tag": "Environmental Toxicity & Mold",
+          "price": "$399",
+          "method": "Urine Metabolite Mass Spectrometry",
+          "description": "The MycoToxin Panel tests for 16 of the most common mycotoxins emitted by 300 varieties of molds providing insights into potential mold toxicity, chronic fatigue, immune suppression, and environmental exposures.",
+          "highlights": [
+            "Ochratoxin A",
+            "Aflatoxin B1, B2, G1, G2",
+            "Gliotoxin Derivative",
+            "Zearalenone",
+            "Satratoxin G & H",
+            "Verrucarin A & J"
+          ],
+          "biomarkers": [
+            "Ochratoxin A",
+            "Roridin E",
+            "Verrucarin A",
+            "Zearalenone",
+            "Aflatoxin B1",
+            "Aflatoxin B2",
+            "Aflatoxin G1",
+            "Aflatoxin G2",
+            "Isosatratoxin F",
+            "Roridin A",
+            "Roridin H",
+            "Roridin L-2",
+            "Satratoxin G",
+            "Satratoxin H",
+            "Verrucarin J",
+            "Gliotoxin Derivative"
+          ]
+        },
+        {
+          "icon": "fa-hourglass-half",
+          "name": "TruAge + TruHealth Epigenetic Panel",
+          "tag": "Biological Age & Epigenetic Longevity",
+          "price": "$799",
+          "method": "Single Blood Draw • DNA Methylation Sequencing",
+          "description": "The Combination Kit brings together TruAge and TruHealth from a single blood collection, pairing insights into biological aging with epigenetic indicators of health. TruAge assesses biological age, pace of aging, and aging across 11 organ systems through OMICmAge, DunedinPACE, and SYMPHONYAge. TruHealth adds context through markers related to metabolic health, inflammation, immune function, nutrition, hormones, and environmental exposures. Together, they provide a comprehensive foundation for establishing a baseline and tracking changes over time.",
+          "highlights": [
+            "OMICmAge (Biological Age)",
+            "DunedinPACE (Pace of Aging)",
+            "SYMPHONYAge (11 Organ Systems)",
+            "Average Telomere Length",
+            "Insulin-like Growth Factor 1 (IGF-1)",
+            "Interleukin-6 & C-Reactive Protein",
+            "Omega-3 & EPA Fatty Acids",
+            "Environmental Exposures (PFAS)"
+          ],
+          "biomarkers": [
+            "Average Telomere Length",
+            "2-Hydroxyfluorene Sulfate (Epigenetic)",
+            "4-Hydroxyphenylacetylglutamine (Epigenetic)",
+            "Adiponectin (Epigenetic)",
+            "Albumin (Epigenetic)",
+            "Alcohol Consumption Risk",
+            "Alkaline Phosphatase (Epigenetic)",
+            "Allantoin (Epigenetic)",
+            "Vitamin E (Epigenetic)",
+            "Androsterone Sulfate (Epigenetic)",
+            "Apolipoprotein A1 (Epigenetic)",
+            "Blood Urea Nitrogen (Epigenetic)",
+            "C-Reactive Protein (Epigenetic)",
+            "Creatinine (Epigenetic)",
+            "Cystathionine (Epigenetic)",
+            "Cystatin C (Epigenetic)",
+            "DHEA Sulfate (Epigenetic)",
+            "Dimethylarginine (Epigenetic)",
+            "DunedinPACE: Pace of Aging",
+            "Eicosapentaenoic Acid (Epigenetic)",
+            "Erythritol (Epigenetic)",
+            "Glucose (Epigenetic)",
+            "Glutamine (Epigenetic)",
+            "Glycine (Epigenetic)",
+            "Glycoprotein Acetyls (Epigenetic)",
+            "Hemoglobin A1c (Epigenetic)",
+            "HDL Particle Size (Epigenetic)",
+            "HDL Cholesterol (Epigenetic)",
+            "Insulin-like Growth Factor 1 (Epigenetic)",
+            "Interleukin-6 (Epigenetic)",
+            "Insulin-like Growth Factor-Binding Protein 2 (Epigenetic)",
+            "Kynurenine (Epigenetic)",
+            "LDL Cholesterol (Epigenetic)",
+            "Leptin (Epigenetic)",
+            "Lymphocyte Count (Epigenetic)",
+            "Methionine Sulfone (Epigenetic)",
+            "Neutrophils % (Epigenetic)",
+            "Nicotinamide Riboside (Epigenetic)",
+            "Omega-3 (Epigenetic)",
+            "OMICmAge: Biological Age",
+            "Palmitoylcarnitine (Epigenetic)",
+            "Perfluorooctanesulfonate (Epigenetic)",
+            "Perfluorooctanoate (Epigenetic)",
+            "Phenylacetylglutamine (Epigenetic)",
+            "Quinolinate (Epigenetic)",
+            "Vitamin A (Epigenetic)",
+            "S-(3-hydroxypropyl)mercapturic Acid (HPMA) (Epigenetic)",
+            "Serum Amyloid A-1 Protein (Epigenetic)",
+            "Serum Paraoxonase/Arylesterase 1 (PON1) (Epigenetic)",
+            "Saturated Fatty Acids (Epigenetic)",
+            "Smoking Risk",
+            "Sphingomyelins (Epigenetic)",
+            "SYMPHONYAge: Blood Age",
+            "SYMPHONYAge: Brain Age",
+            "SYMPHONYAge: Heart Age",
+            "SYMPHONYAge: Inflammation Age",
+            "SYMPHONYAge: Kidney Age",
+            "SYMPHONYAge: Liver Age",
+            "SYMPHONYAge: Lung Age",
+            "SYMPHONYAge: Metabolic Age",
+            "SYMPHONYAge: Musculoskeletal Age",
+            "Choline (Epigenetic)",
+            "Triglycerides (Epigenetic)",
+            "Uric Acid (Epigenetic)",
+            "SYMPHONYAge: Hormone Age",
+            "SYMPHONYAge: Immune Age",
+            "Vanillactic Acid (Epigenetic)",
+            "Vanillylmandelic Acid (Epigenetic)",
+            "VLDL Particle Size (Epigenetic)",
+            "White Blood Cell Count (Epigenetic)"
+          ]
+        },
+        {
+          "icon": "fa-vial",
+          "name": "OVI Hormone Panel (via Quest Labs)",
+          "tag": "Endocrine & Metabolic Baseline",
+          "price": "$99",
+          "method": "Venous Blood Draw via Quest Diagnostics",
+          "description": "Essential clinical baseline panel testing comprehensive testosterone levels (total, free, bioavailable), estradiol, sex hormone binding globulin, prostate health (PSA), full metabolic function, liver and kidney chemistry, and complete blood counts.",
+          "highlights": [
+            "Testosterone (Total, Free & Bioavailable)",
+            "Estradiol & SHBG",
+            "PSA (Total, Free & % Free)",
+            "Comprehensive Metabolic Panel (CMP)",
+            "Complete Blood Count (CBC with Differential)",
+            "Lipid Panel (HDL, LDL, Triglycerides)"
+          ],
+          "biomarkers": [
+            "Alanine Aminotransferase (ALT)",
+            "Albumin",
+            "Albumin/Globulin Ratio",
+            "Alkaline Phosphatase (ALP)",
+            "Aspartate Aminotransferase (AST)",
+            "BUN/Creatinine Ratio",
+            "Band Neutrophils",
+            "Band Neutrophils (%)",
+            "Basophils",
+            "Basophils (%)",
+            "Blasts",
+            "Blasts (%)",
+            "Blood Urea Nitrogen",
+            "Calcium",
+            "Carbon Dioxide",
+            "Chloride",
+            "Creatinine",
+            "Eosinophils",
+            "Eosinophils (%)",
+            "Estimated Glomerular Filtration Rate",
+            "Estradiol",
+            "Globulin (Calculated)",
+            "Glucose (Blood)",
+            "HDL Cholesterol",
+            "Hematocrit",
+            "Hemoglobin (HGB)",
+            "LDL Cholesterol (by calculation)",
+            "Lymphocytes",
+            "Lymphocytes (%)",
+            "Mean Corpuscular Hemoglobin (MCH)",
+            "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+            "Mean Corpuscular Volume",
+            "Mean Platelet Volume (MPV)",
+            "Metamyelocytes",
+            "Metamyelocytes (%)",
+            "Monocytes",
+            "Monocytes (%)",
+            "Myelocytes",
+            "Myelocytes (%)",
+            "Neutrophils",
+            "Neutrophils (%)",
+            "Non-HDL Cholesterol",
+            "Nucleated RBC",
+            "Nucleated RBC (%)",
+            "Platelet Count",
+            "Potassium",
+            "Promyelocytes",
+            "Promyelocytes (%)",
+            "Prostate-specific antigen (PSA), % Free",
+            "Prostate-specific antigen (PSA), Free",
+            "Prostate-specific antigen (PSA), Total",
+            "Protein, Total",
+            "Reactive Lymphocytes",
+            "Red Blood Cell Count (RBC)",
+            "Red Cell Distribution Width (RDW)",
+            "Sex Hormone Binding Globulin (SHBG)",
+            "Sodium",
+            "Testosterone, Bioavailable",
+            "Testosterone, Free",
+            "Testosterone, Total",
+            "Total Bilirubin",
+            "Total Cholesterol",
+            "Total Cholesterol / HDL Ratio",
+            "Triglycerides",
+            "White Blood Cell Count (WBC)"
+          ]
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "name": "OVI Full Functional Panel",
+          "tag": "Advanced Functional & Cardiovascular Longevity",
+          "price": "$499",
+          "method": "Comprehensive Diagnostic Draw via Quest Labs",
+          "description": "Our most complete clinical blood evaluation for optimizing healthspan. Pairs full hormone and thyroid profiles with advanced cardiovascular markers (ApoB, Lipoprotein(a), Homocysteine, hs-CRP), heavy metal toxicity (Lead, Mercury, Arsenic), vitamin levels (B12, D, Ferritin), and autoimmune antibodies.",
+          "highlights": [
+            "Apolipoprotein B (ApoB) & Lipoprotein(a)",
+            "Heavy Metals: Lead, Mercury & Arsenic",
+            "Thyroid Panel (TSH, Total T3, Total T4, Free T4 Index)",
+            "hs-CRP & Homocysteine Cardiovascular Risk",
+            "Vitamin B12, Folate & 25-OH Vitamin D",
+            "Antinuclear Antibodies Screen (IFA)",
+            "Ferritin, Iron Saturation & TIBC",
+            "Full Hormone, Lipid & Metabolic Panels"
+          ],
+          "biomarkers": [
+            "ABO Group",
+            "Alanine Aminotransferase (ALT)",
+            "Albumin",
+            "Albumin/Globulin Ratio",
+            "Alkaline Phosphatase (ALP)",
+            "Antinuclear Antibodies Screen (IFA)",
+            "Apolipoprotein B",
+            "Arsenic, Blood",
+            "Aspartate Aminotransferase (AST)",
+            "BUN/Creatinine Ratio",
+            "Band Neutrophils",
+            "Band Neutrophils (%)",
+            "Basophils",
+            "Basophils (%)",
+            "Blasts",
+            "Blasts (%)",
+            "Blood Urea Nitrogen",
+            "C-Reactive Protein",
+            "Calcium",
+            "Carbon Dioxide",
+            "Chloride",
+            "Creatinine",
+            "Eosinophils",
+            "Eosinophils (%)",
+            "Estimated Glomerular Filtration Rate",
+            "Ferritin",
+            "Folate",
+            "Free T4 Index (T7)",
+            "Globulin (Calculated)",
+            "Glucose (Blood)",
+            "HDL Cholesterol",
+            "Hematocrit",
+            "Hemoglobin (HGB)",
+            "Hemoglobin A1c",
+            "Homocysteine",
+            "Iron % Saturation",
+            "Iron, Total",
+            "LDL Cholesterol (by calculation)",
+            "Lead (Venous)",
+            "Lipoprotein (a)",
+            "Lymphocytes",
+            "Lymphocytes (%)",
+            "Magnesium",
+            "Mean Corpuscular Hemoglobin (MCH)",
+            "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+            "Mean Corpuscular Volume",
+            "Mean Platelet Volume (MPV)",
+            "Mercury, Blood",
+            "Metamyelocytes",
+            "Metamyelocytes (%)",
+            "Monocytes",
+            "Monocytes (%)",
+            "Myelocytes",
+            "Myelocytes (%)",
+            "Neutrophils",
+            "Neutrophils (%)",
+            "Non-HDL Cholesterol",
+            "Nucleated RBC",
+            "Nucleated RBC (%)",
+            "Platelet Count",
+            "Potassium",
+            "Promyelocytes",
+            "Promyelocytes (%)",
+            "Prostate-specific antigen (PSA), % Free",
+            "Prostate-specific antigen (PSA), Free",
+            "Prostate-specific antigen (PSA), Total",
+            "Protein, Total",
+            "Reactive Lymphocytes",
+            "Red Blood Cell Count (RBC)",
+            "Red Cell Distribution Width (RDW)",
+            "Rh Type",
+            "Sex Hormone Binding Globulin (SHBG)",
+            "Sodium",
+            "T3, Total",
+            "T4 (Thyroxine), Total",
+            "Testosterone, Bioavailable",
+            "Testosterone, Free",
+            "Testosterone, Total",
+            "Thyroid-Stimulating Hormone",
+            "Total Bilirubin",
+            "Total Cholesterol",
+            "Total Cholesterol / HDL Ratio",
+            "Total Iron Binding Capacity (TIBC)",
+            "Triglycerides",
+            "Vitamin B12 (Cobalamin)",
+            "Vitamin D, 25-OH, Total",
+            "White Blood Cell Count (WBC)"
+          ]
+        },
+        {
+          "icon": "fa-shield-virus",
+          "name": "OVI Infectious Disease Panel",
+          "tag": "Pathogen, Lyme & Viral Immunoblot",
+          "price": "$599",
+          "method": "Immunoblot & Serology Screen via Quest Labs",
+          "description": "Deep-level screening for stealth and chronic infections. Evaluates 14 specific Lyme disease immunoblot bands (IgG and IgM), chronic viral reactivations (EBV, CMV, HSV 1 & 2), fungal antibodies (Candida albicans IgA/IgG/IgM), blood parasites, and viral status.",
+          "highlights": [
+            "Lyme Disease Immunoblot (14 IgG & IgM Bands)",
+            "Epstein-Barr Virus (EBNA & VCA IgG/IgM)",
+            "Cytomegalovirus (CMV IgG/IgM)",
+            "Candida albicans (IgA, IgG, IgM)",
+            "Herpes Simplex Virus 1 & 2 (IgG)",
+            "Blood Parasite & Toxoplasma Screen",
+            "Hepatitis A, B, C & HIV 1+2 Markers",
+            "Complete Metabolic & CBC Baseline"
+          ],
+          "biomarkers": [
+            "Lyme Disease Bands",
+            "18 KD (IgG) Band",
+            "23 KD (IgG) Band",
+            "23 KD (IgM) Band",
+            "28 KD (IgG) Band",
+            "30 KD (IgG) Band",
+            "39 KD (IgG) Band",
+            "39 KD (IgM) Band",
+            "41 KD (IgG) Band",
+            "41 KD (IgM) Band",
+            "45 KD (IgG) Band",
+            "58 KD (IgG) Band",
+            "66 KD (IgG) Band",
+            "93 KD (IgG) Band",
+            "Lyme Disease Antibodies (IgG), Immunoblot",
+            "Lyme Disease Antibodies (IgM), Immunoblot",
+            "Candida albicans IgA",
+            "Candida albicans IgG",
+            "Candida albicans IgM",
+            "Cytomegalovirus antibody (igg)",
+            "Cytomegalovirus antibody (igm)",
+            "Epstein-barr virus nuclear antigen (ebna) antibody (igg)",
+            "Epstein-barr virus viral capsid antigen (vca) antibody (igg)",
+            "Epstein-barr virus viral capsid antigen (vca) antibody (igm)",
+            "HIV 1+2 Ab+HIV1 p24 Ag",
+            "Hepatitis A IgM",
+            "Hepatitis B Core Antibody IgM",
+            "Hepatitis B Surface Antigen",
+            "Hepatitis C Virus Ab",
+            "Herpes Simplex Virus 1 (IgG), Type-Specific Antibody",
+            "Herpes Simplex Virus 2 (IgG), Type-Specific Antibody",
+            "Toxoplasma Antibody (IgG)",
+            "Parasite, Blood",
+            "RPR (Reagin Ab)",
+            "SARS-CoV-2 Ab",
+            "Alanine Aminotransferase (ALT)",
+            "Albumin",
+            "Albumin/Globulin Ratio",
+            "Alkaline Phosphatase (ALP)",
+            "Aspartate Aminotransferase (AST)",
+            "BUN/Creatinine Ratio",
+            "Band Neutrophils",
+            "Band Neutrophils (%)",
+            "Basophils",
+            "Basophils (%)",
+            "Blasts",
+            "Blasts (%)",
+            "Blood Urea Nitrogen",
+            "Calcium",
+            "Carbon Dioxide",
+            "Chloride",
+            "Creatinine",
+            "Eosinophils",
+            "Eosinophils (%)",
+            "Estimated Glomerular Filtration Rate",
+            "Globulin (Calculated)",
+            "Glucose (Blood)",
+            "Hematocrit",
+            "Hemoglobin (HGB)",
+            "Lymphocytes",
+            "Lymphocytes (%)",
+            "Mean Corpuscular Hemoglobin (MCH)",
+            "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+            "Mean Corpuscular Volume",
+            "Mean Platelet Volume (MPV)",
+            "Metamyelocytes",
+            "Metamyelocytes (%)",
+            "Monocytes",
+            "Monocytes (%)",
+            "Myelocytes",
+            "Myelocytes (%)",
+            "Neutrophils",
+            "Neutrophils (%)",
+            "Nucleated RBC",
+            "Nucleated RBC (%)",
+            "Platelet Count",
+            "Potassium",
+            "Promyelocytes",
+            "Promyelocytes (%)",
+            "Protein, Total",
+            "Reactive Lymphocytes",
+            "Red Blood Cell Count (RBC)",
+            "Red Cell Distribution Width (RDW)",
+            "Sodium",
+            "Total Bilirubin",
+            "White Blood Cell Count (WBC)"
+          ]
+        }
+      ]
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "Why It Works When<br><span class=\"text-primary\">Standard Labs Fail</span>",
+      "body": "Standard reference intervals help clinicians interpret results in context. Additional tests may be useful when supported by symptoms, history, examination, or risk factors. Our advanced panels give your provider more information to review with you. Lab results alone do not establish a diagnosis.",
+      "bullets": [
+        "Ordered & reviewed by licensed medical doctors",
+        "Looks at where results fall within reference ranges",
+        "Includes clear 1-on-1 doctor consultation & action plan"
+      ],
+      "stats": [
+        {
+          "value": "Deep",
+          "label": "Broader panels beyond routine tests"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "1-on-1",
+          "label": "Personalized MD consultation"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-microscope",
+          "title": "Intracellular Precision",
+          "detail": "We measure nutrient levels inside your cells where they actually work, rather than just floating in serum."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "Actionable Doctor Plan",
+          "detail": "You don't just get a stack of confusing numbers—our doctor gives you a simple, step-by-step treatment plan."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "My doctor said my bloodwork is normal, so why do I feel bad?",
+        "reality": "Standard labs compare results with wide population ranges. Symptoms can have causes that routine tests do not capture, so your provider may order additional tests when appropriate. Results are interpreted in context."
+      },
+      {
+        "myth": "Do I need to fast before getting my blood drawn?",
+        "reality": "For most comprehensive hormone and lipid panels, yes—a simple 8 to 12 hour overnight fast (water is okay) gives our doctor the cleanest, most accurate health reading."
+      },
+      {
+        "myth": "Is doctor-guided lab testing covered or simple?",
+        "reality": "Yes! We make lab testing easy and seamless. You can get drawn right at our St. Petersburg clinic or at a local lab, followed by a full doctor consult."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-flask",
+          "label": "Deep Labs"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Doctor Reviewed"
+        },
+        {
+          "icon": "fa-bullseye",
+          "label": "Exact Target"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Provider Reviewed"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Lab Depth",
+          "without": "Basic 5-marker check",
+          "with": "Full comprehensive biomarker audit"
+        },
+        {
+          "metric": "Reference Ranges",
+          "without": "Wide 'sick population' normal",
+          "with": "Interpreted in clinical context"
+        },
+        {
+          "metric": "Genetic & Toxic Screening",
+          "without": "Never checked",
+          "with": "MTHFR, heavy metals & ApoB checked"
+        },
+        {
+          "metric": "Doctor Review",
+          "without": "Automated portal email",
+          "with": "Detailed 1-on-1 MD consultation"
+        },
+        {
+          "metric": "Treatment Plan",
+          "without": "No action plan given",
+          "with": "Custom doctor protocol prescribed"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Complete Vitality & Hormone Panel",
+          "tag": "Most Popular",
+          "compounds": "Full Hormones + Thyroid + Metabolic",
+          "description": "Our foundational lab review checking major hormone, thyroid, and blood sugar markers."
+        },
+        {
+          "name": "MTHFR & Methylation DNA Audit",
+          "tag": "Genetics",
+          "compounds": "MTHFR Genes + Homocysteine + Folate",
+          "description": "Uncovers genetic methylation roadblocks to fix fatigue, brain fog, and mood slumps."
+        },
+        {
+          "name": "Total Body Longevity & Cardiac Audit",
+          "tag": "Complete Check",
+          "compounds": "ApoB + Heavy Metals + Micronutrients",
+          "description": "Comprehensive testing for cardiovascular markers, metal burden, and intracellular vitamins."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's order to get advanced lab testing?",
+        "answer": "Our licensed medical doctor provides the required lab order! You will consult with our medical team, who orders your custom panel based on your specific health goals and symptoms."
+      },
+      {
+        "question": "What does the doctor-guided lab program include?",
+        "answer": "Your program includes the physician lab order, your blood draw at our clinic or a local lab partner, a complete lab analysis, and a detailed 1-on-1 doctor consultation to explain your results."
+      },
+      {
+        "question": "Where do I go to get my blood drawn?",
+        "answer": "You can get your blood drawn right here at our comfortable St. Petersburg medical clinic, or we can send an order to a convenient local Quest or LabCorp near you!"
+      },
+      {
+        "question": "How long does it take to get my lab results back?",
+        "answer": "Most routine hormone and metabolic lab results return within 3 to 5 business days. Specialized genetic or heavy metal panels typically take 7 to 10 days."
+      },
+      {
+        "question": "Will the doctor explain my numbers and create a treatment plan?",
+        "answer": "Yes! You won't be left guessing. Our doctor will walk you through every single marker in plain English and design a custom treatment plan (TRT, weight loss, peptides, or vitamins) tailored to your body."
+      },
+      {
+        "question": "How do I get started with advanced lab testing?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will order your custom lab panel today!"
+      }
+    ],
+    "labsGuide": {
+      "buttonLabel": "View Advanced Lab Testing Guide",
+      "eyebrow": "OVI Wellness | Advanced Lab Testing",
+      "title": "Better Insights. Smarter Wellness. Personalized Care.",
+      "intro": [
+        "At OVI Wellness, we believe understanding your health starts with understanding what’s happening inside your body. Our comprehensive lab testing options provide valuable insights into hormone levels, gut health, biological aging, metabolic function, and more.",
+        "Whether you’re looking to optimize your wellness or investigate specific health concerns, our testing options help you and your provider make informed decisions about your health."
+      ],
+      "evaluatesLabel": "What It Evaluates:",
+      "whyLabel": "Why Choose This Test?",
+      "tests": [
+        {
+          "name": "GI Gut Map Stool Test",
+          "price": "$699",
+          "subtitle": "Gut Health & Microbiome Analysis",
+          "intro": "Your gut plays an important role in digestion, immune function, and overall wellness. Our advanced Gut Map Test provides an in-depth look at your gut microbiome using comprehensive stool analysis technology.",
+          "evaluates": [
+            "Beneficial and potentially harmful gut bacteria",
+            "Digestive function and nutrient absorption markers",
+            "Gut inflammation and intestinal permeability markers",
+            "Parasites, yeast, and other microorganisms",
+            "Microbiome diversity and bacterial balance"
+          ],
+          "why": "Gain a deeper understanding of your digestive health and identify potential imbalances that may help guide a personalized wellness plan."
+        },
+        {
+          "name": "Mycotoxin Urine Analysis Panel",
+          "price": "$399",
+          "subtitle": "Mold Toxin Exposure Assessment",
+          "intro": "Concerned about possible mold exposure? Our Mycotoxin Panel screens for 16 mycotoxins associated with various types of mold.",
+          "evaluates": [
+            "Selected mold-related toxins",
+            "Ochratoxins and aflatoxins",
+            "Trichothecene mycotoxins",
+            "Zearalenone and other fungal toxins"
+          ],
+          "why": "This specialized urine test provides information about selected mycotoxins that may be present in your body, offering additional context for a provider-guided evaluation of potential exposure."
+        },
+        {
+          "name": "TruAge + TruHealth",
+          "price": "$799",
+          "subtitle": "Biological Age & Longevity Testing",
+          "intro": "Your chronological age only tells part of your story. TruAge + TruHealth combines advanced epigenetic testing with biological aging assessments to explore how your body is aging at a cellular and organ-system level.",
+          "evaluates": [
+            "Estimated biological age and pace of aging",
+            "Aging patterns across 11 organ systems",
+            "Metabolic health and inflammation indicators",
+            "Immune function and hormonal health markers",
+            "Nutrition-related and environmental exposure indicators"
+          ],
+          "why": "Discover insights into your biological aging profile, establish a baseline, and track changes in selected health and aging markers over time."
+        },
+        {
+          "name": "OVI Hormone Panel",
+          "price": "$99",
+          "subtitle": "Hormone & General Health Assessment",
+          "intro": "Hormones influence many important functions throughout the body. Our OVI Hormone Panel evaluates key hormone levels alongside important general health markers.",
+          "evaluates": [
+            "Total, free, and bioavailable testosterone",
+            "Estradiol and sex hormone-binding globulin (SHBG)",
+            "Cholesterol and cardiovascular health markers",
+            "Liver and kidney function",
+            "Blood counts and metabolic indicators",
+            "Prostate-specific antigen (PSA)"
+          ],
+          "why": "Get a clearer picture of key hormone levels and important health markers to support informed discussions about hormonal wellness and potential treatment options."
+        },
+        {
+          "name": "OVI Full Functional Panel",
+          "price": "$499",
+          "subtitle": "Comprehensive Health Assessment",
+          "intro": "Take a more comprehensive approach to understanding your health. Our Full Functional Panel evaluates a broad range of biomarkers related to metabolic, cardiovascular, thyroid, nutritional, and hormonal health.",
+          "evaluates": [
+            "Hormone levels and thyroid function",
+            "Cholesterol and cardiovascular risk markers",
+            "Blood sugar and metabolic health",
+            "Inflammation and immune-related markers",
+            "Vitamin and mineral levels",
+            "Liver and kidney function",
+            "Selected heavy metals and environmental exposures"
+          ],
+          "why": "Ideal for individuals seeking a broad health assessment, this panel provides detailed laboratory information to help guide personalized wellness recommendations and ongoing health monitoring."
+        },
+        {
+          "name": "OVI Infectious Disease Panel",
+          "price": "$599",
+          "subtitle": "Comprehensive Infectious Disease Screening",
+          "intro": "Our Infectious Disease Panel evaluates laboratory markers associated with a range of viral, bacterial, and other infections, along with general health indicators.",
+          "evaluates": [
+            "Lyme disease antibodies",
+            "Epstein-Barr virus (EBV) and cytomegalovirus (CMV) antibodies",
+            "Hepatitis A, B, and C markers",
+            "HIV screening",
+            "Herpes simplex virus (HSV-1 and HSV-2) antibodies",
+            "Candida-related antibodies and additional infectious markers",
+            "Blood counts and liver and kidney function"
+          ],
+          "why": "This panel provides a broad set of laboratory results that may assist your healthcare provider in evaluating suspected infections and determining whether additional testing is appropriate."
+        }
+      ],
+      "closing": {
+        "title": "Your Health Deserves a Personalized Approach",
+        "body": "At OVI Wellness, advanced testing is more than numbers on a lab report. It’s about gaining meaningful insights and using that information to guide your wellness journey.",
+        "ready": "Ready to learn more about your health?",
+        "explore": "Explore our advanced laboratory testing options and schedule your appointment with OVI Wellness.",
+        "cta": "Book Your Lab Testing Consultation"
+      },
+      "disclaimer": "Testing recommendations, interpretation, and follow-up care are determined by your healthcare provider. Laboratory results alone do not establish a diagnosis. Certain specialized assessments have limitations and may not be appropriate for every patient.",
+      "close": "Close"
+    },
+    "localArea": {
+      "headline": "Advanced Lab Testing in St. Petersburg, FL",
+      "body": "<p>OVI Wellness offers advanced and specialty lab testing at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County. A licensed provider reviews your results with you and explains what they mean for your health goals. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "detox",
+    "type": "additional",
+    "tabLabel": "Detox Protocols",
+    "href": "detox",
+    "title": "Evaluation of Persistent Gastrointestinal or Exposure-Related Symptoms",
+    "lead": "Clear out mold toxins, gut bugs, and heavy fatigue so you feel light, sharp, and energized.",
+    "description": "Symptoms such as fatigue, bloating, and cognitive complaints have many possible causes. A clinician can evaluate whether targeted testing is appropriate. Our doctors use lab testing and supportive care plans when clinically appropriate.",
+    "icon": "fa-leaf",
+    "delay": "-2s",
+    "features": [
+      "Simple lab test for hidden mold & gut bugs",
+      "Doctor-prescribed cellular cleansing",
+      "Fix bloating, brain fog & constant fatigue",
+      "Supervised by licensed clinicians"
+    ],
+    "image": "assets/images/photos/team-group.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "Mold & Gut Testing and Detox Care in St. Petersburg | OVI Wellness",
+    "pageDescription": "Doctor-guided gut and mold-related care in St. Petersburg, FL, starting with GI-MAP and mycotoxin testing and a personalized plan.",
+    "heroHeadline": "Gut Health &<br><span class=\"text-primary\">Detox Support</span>",
+    "heroTitle": "Gut & Mold-Related Care in St. Petersburg, FL",
+    "heroSubheadline": "Prescription Mold & Gut Detox protocols, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best Detox Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your main health struggle?",
+        "sub": "Pick what you want to clear up first.",
+        "options": [
+          {
+            "value": "mold",
+            "icon": "fa-disease",
+            "title": "Mold Exposure & Fatigue",
+            "desc": "Feeling brain fog, fatigue, or breathing issues after mold exposure."
+          },
+          {
+            "value": "gut",
+            "icon": "fa-bug",
+            "title": "Bloating & Gut Issues",
+            "desc": "Constant bloating, stomach cramps, or sluggish digestion."
+          },
+          {
+            "value": "reset",
+            "icon": "fa-arrows-rotate",
+            "title": "Total Body Reset",
+            "desc": "Want a complete doctor-led detox to clean up energy markers."
+          }
+        ]
+      },
+      "step2": {
+        "question": "How long have you felt this way?",
+        "sub": "Helps our doctor choose your starting plan.",
+        "options": [
+          {
+            "value": "months",
+            "icon": "fa-calendar",
+            "title": "A Few Months",
+            "desc": "Recent fatigue, bloating, or skin flare-ups."
+          },
+          {
+            "value": "years",
+            "icon": "fa-calendar-alt",
+            "title": "A Few Years",
+            "desc": "Ongoing digestive trouble or chronic fatigue for years."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Have you completed a medical detox test before?",
+        "sub": "Helps our doctor guide your lab test.",
+        "options": [
+          {
+            "value": "no",
+            "icon": "fa-times",
+            "title": "First Time",
+            "desc": "I have never done a clinical detox test."
+          },
+          {
+            "value": "yes",
+            "icon": "fa-check",
+            "title": "Yes, I Have",
+            "desc": "I have tried store detoxes or basic cleanses before."
+          }
+        ]
+      },
+      "protocols": {
+        "mold": {
+          "tag": "Recommended Mold Detox Plan",
+          "name": "Total Mold & Mycotoxin Clearance",
+          "peptides": "Prescription Antifungal + Cellular Binders",
+          "icon": "fa-disease",
+          "desc": "A doctor-guided plan that tests for mold exposure markers and, when clinically appropriate, uses prescribed supportive treatment.",
+          "goalModifiers": {
+            "no": "First-time plan starting with a simple urine lab test to check for hidden mold toxins.",
+            "yes": "Targeted doctor protocol for patients with mold-related findings, when clinically appropriate."
+          },
+          "social": "Results vary by patient."
+        },
+        "gut": {
+          "tag": "Gut Reset Plan",
+          "name": "Targeted Gut Evaluation & Support",
+          "peptides": "Prescription Antiparasitic + Gut Support Protocol",
+          "icon": "fa-bug",
+          "desc": "Testing and, when clinically appropriate, prescription treatment for patients with digestive symptoms.",
+          "goalModifiers": {
+            "no": "Includes lab testing to look for possible gut causes of your symptoms.",
+            "yes": "A more detailed clinical evaluation for persistent gut symptoms."
+          },
+          "social": "78 patients achieved flat, comfortable digestion with this protocol."
+        },
+        "reset": {
+          "tag": "Total Vitality Plan",
+          "name": "Systemic Body & Energy Reset",
+          "peptides": "Full Lab Panel + Liver & Gut Detox",
+          "icon": "fa-arrows-rotate",
+          "desc": "A comprehensive lab evaluation and, when clinically appropriate, a supportive care plan.",
+          "goalModifiers": {
+            "no": "Complete baseline lab check to pinpoint what is holding your daily energy back.",
+            "yes": "Your provider will tailor supportive care to your lab results."
+          },
+          "social": "Results vary by patient."
+        }
+      },
+      "timelineMap": {
+        "months": "6–8 weeks (Shorter Plan)",
+        "years": "8–12 weeks (Full Reset Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Detox Care?",
+      "intro": "Detox care is a supportive wellness approach planned by licensed doctors. We test your health markers first to decide what is appropriate for you. Results vary.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Brain Fog & Fatigue",
+          "detail": "Adults dealing with constant exhaustion, poor focus, or heavy mornings."
+        },
+        {
+          "label": "Unexplained Bloating",
+          "detail": "Anyone struggling with stomach cramps, irregular digestion, or food reactions."
+        },
+        {
+          "label": "Known Mold Exposure",
+          "detail": "People who lived or worked in moldy buildings and feel run down."
+        },
+        {
+          "label": "Failed Juice Cleanses",
+          "detail": "Anyone tired of grocery store teas or juice fasts that don't solve real problems."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for doctor-prescribed lab testing and targeted supportive care."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed detox options tailored to your body after simple lab testing.",
+      "items": [
+        {
+          "icon": "fa-vial",
+          "name": "Mycotoxin Mold Analysis",
+          "tag": "Mold Test",
+          "description": "Urine lab testing for mold exposure markers, to help your provider decide on next steps."
+        },
+        {
+          "icon": "fa-leaf",
+          "name": "Prescription Antifungal Therapy",
+          "tag": "Mold Clear",
+          "description": "Targeted prescription care for patients with mold-related findings, when clinically appropriate."
+        },
+        {
+          "icon": "fa-bug",
+          "name": "Gut Bug & Parasite Eradication",
+          "tag": "Gut Health",
+          "description": "Advanced testing, with prescription treatment when clinically appropriate."
+        },
+        {
+          "icon": "fa-shield-alt",
+          "name": "Cellular Tox-Binder Protocol",
+          "tag": "Binders",
+          "description": "Prescription binders, when clinically appropriate, as determined by your provider."
+        },
+        {
+          "icon": "fa-heartbeat",
+          "name": "Liver & Lymphatic Support",
+          "tag": "Organ Support",
+          "description": "Nutrient and glutathione support, when clinically appropriate. Glutathione is generally compounded and not FDA-approved."
+        },
+        {
+          "icon": "fa-flask",
+          "name": "Doctor Lab Check",
+          "tag": "Baseline Labs",
+          "description": "Comprehensive blood and urine tests so your doctor can review your health and track your progress."
+        }
+      ]
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "Why It Works When<br><span class=\"text-primary\">Juice Fasting Fails</span>",
+      "body": "Juice fasts only flush water and do not test for mold or gut findings. Our doctor-guided protocols use lab testing to look for specific markers. When clinically appropriate, we then prescribe medical binders and antifungals under supervision. Results vary.",
+      "bullets": [
+        "Prescribed & monitored by licensed medical doctors",
+        "Based on real urine and blood lab tests",
+        "Does not require extreme fasting"
+      ],
+      "stats": [
+        {
+          "value": "Targeted",
+          "label": "Protocols adapted to your tests"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "0%",
+          "label": "Extreme fasting required"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-microscope",
+          "title": "Real Lab Testing",
+          "detail": "We use urine mycotoxin panels to look for markers of exposure before starting. Test results alone do not establish a diagnosis."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "Prescription Binders",
+          "detail": "Prescription binders are used by some providers when testing supports it. Results vary."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Do I have to go on an extreme juice fast?",
+        "reality": "No. Extreme juice fasts are not a medical treatment for mold or gut findings. Our doctor plans are based on lab testing and clinical judgment, and you eat normally."
+      },
+      {
+        "myth": "Is a medical detox harsh on my body?",
+        "reality": "No. Our doctors customize your starting dose based on your lab work and check in regularly. Individual responses vary."
+      },
+      {
+        "myth": "How is detox care supervised?",
+        "reality": "Treatments are prescribed by licensed medical doctors after an evaluation. All treatments carry risks, which your provider will discuss with you. Some medications may be compounded, and compounded medications are not FDA-approved."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-vial",
+          "label": "Lab Tested"
+        },
+        {
+          "icon": "fa-leaf",
+          "label": "Gut Health"
+        },
+        {
+          "icon": "fa-brain",
+          "label": "Focus"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Doctor Checked"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Diagnostic Method",
+          "without": "Guessing / store teas",
+          "with": "Real lab tests (mycotoxins/gut)"
+        },
+        {
+          "metric": "Approach",
+          "without": "No testing",
+          "with": "Care guided by test results"
+        },
+        {
+          "metric": "Symptom Review",
+          "without": "Not evaluated",
+          "with": "Clinician reviews your symptoms and labs"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Unmonitored web kits",
+          "with": "Licensed MD review & labs"
+        },
+        {
+          "metric": "Follow-up",
+          "without": "No follow-up",
+          "with": "Provider follow-up"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Mold & Mycotoxin Evaluation Plan",
+          "tag": "Most Popular",
+          "compounds": "Antifungal + Binder (when appropriate)",
+          "description": "Our top mold protocol combining prescription antifungals with cellular binders to clear mold fatigue."
+        },
+        {
+          "name": "Total Gut & Parasite Reset",
+          "tag": "Gut Health",
+          "compounds": "Antiparasitic + Microbiome Protocol",
+          "description": "Testing and prescription treatment, when clinically appropriate, for digestive symptoms."
+        },
+        {
+          "name": "Full Systemic Evaluation",
+          "tag": "Total Reset",
+          "compounds": "Lab Panel + Liver & Lymph Support",
+          "description": "Comprehensive body audit guided by lab testing, with supportive care when clinically appropriate. Results vary."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's consultation for detox protocols?",
+        "answer": "Yes. All our medical detox protocols require a consultation with a licensed medical doctor. Our doctor will evaluate your symptoms and order targeted lab tests before prescribing your plan."
+      },
+      {
+        "question": "What does the doctor-guided detox program include?",
+        "answer": "Your program includes a full medical consultation, specialized urine or blood lab testing, custom prescription binders or antifungals, eating guidelines, and follow-up check-ins."
+      },
+      {
+        "question": "How do I know if I have mold toxins or gut bugs?",
+        "answer": "We order simple, painless lab tests (such as a urine mycotoxin panel or gut stool test) that pinpoint exactly what toxins or microbes are causing your brain fog and bloating."
+      },
+      {
+        "question": "Will I experience uncomfortable detox side effects?",
+        "answer": "Our doctors start your plan gradually and adjust your dose based on how you respond. Side effects are possible, and your provider will review them with you."
+      },
+      {
+        "question": "How long does a medical detox protocol take?",
+        "answer": "Plan length varies with your lab results and clinical goals, and your provider will review the timeline with you. Results vary."
+      },
+      {
+        "question": "How do I get started with a clinical detox?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will order your lab test and start your plan!"
+      }
+    ],
+    "localArea": {
+      "headline": "Mold, Gut Testing and Detox Care in St. Petersburg, FL",
+      "body": "<p>OVI Wellness provides mold and gut testing and supportive detox care at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County, starting with a medical evaluation. Detox care is a supportive wellness approach, results vary, and it is not a treatment for any disease. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "glp-1therapies",
+    "type": "core",
+    "tabLabel": "GLP-1 Weight Loss",
+    "href": "glp-1therapies",
+    "title": "Medical Weight Management with Clinician-Guided Treatment Options",
+    "lead": "A licensed provider evaluates whether a GLP-1 medication is appropriate for you and guides your plan.",
+    "description": "For eligible patients, prescription weight-management medications may reduce appetite and support weight loss when combined with nutrition, physical activity, and ongoing clinical monitoring.",
+    "icon": "fa-weight-scale",
+    "delay": "-1s",
+    "features": [
+      "Support for appetite control",
+      "Support for weight-management goals",
+      "Licensed doctor supervision & care",
+      "Simple weekly doctor-prescribed plan"
+    ],
+    "image": "assets/images/photos/glp1-weight-loss.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "Medical Weight Loss & GLP-1s in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Doctor-guided medical weight loss in St. Petersburg, FL with semaglutide or tirzepatide when appropriate. Labs, nutrition and monthly check-ins.",
+    "heroHeadline": "Medical Weight<br><span class=\"text-primary\">Management</span>",
+    "heroTitle": "Medical Weight Loss With GLP-1s in St. Petersburg, FL",
+    "heroSubheadline": "Prescription GLP-1 options (including semaglutide and tirzepatide), physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best Weight Loss Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your main weight goal?",
+        "sub": "Pick what matters most to you right now.",
+        "options": [
+          {
+            "value": "weight",
+            "icon": "fa-weight",
+            "title": "Lose Weight Fast",
+            "desc": "Burn body fat without feeling hungry all day."
+          },
+          {
+            "value": "metabolic",
+            "icon": "fa-heartbeat",
+            "title": "Fix My Energy & Health",
+            "desc": "Boost metabolism, energy, and overall health."
+          }
+        ]
+      },
+      "step2": {
+        "question": "Have you used GLP-1 weight loss treatments before?",
+        "sub": "Helps our doctor choose your starting dose.",
+        "options": [
+          {
+            "value": "no",
+            "icon": "fa-times-circle",
+            "title": "First Time",
+            "desc": "I have never tried GLP-1 treatments before."
+          },
+          {
+            "value": "yes",
+            "icon": "fa-check-circle",
+            "title": "Yes, I Have",
+            "desc": "I have used Semaglutide or Tirzepatide before."
+          }
+        ]
+      },
+      "step3": {
+        "question": "How much weight do you want to lose?",
+        "sub": "Sets a simple timeline for your results.",
+        "options": [
+          {
+            "value": "moderate",
+            "icon": "fa-arrow-down",
+            "title": "10 to 20 lbs",
+            "desc": "Targeted fat loss for a lighter feel."
+          },
+          {
+            "value": "significant",
+            "icon": "fa-arrow-circle-down",
+            "title": "20+ lbs",
+            "desc": "Major weight loss to rebuild your body."
+          }
+        ]
+      },
+      "protocols": {
+        "weight": {
+          "tag": "Recommended Plan",
+          "name": "Doctor-Guided Fat Burn Plan",
+          "peptides": "FDA-approved medications may be prescribed when indicated.",
+          "icon": "fa-weight-scale",
+          "desc": "A weekly prescription treatment that a licensed provider may consider to help reduce appetite as part of a medical weight-management plan, if you qualify.",
+          "goalModifiers": {
+            "moderate": "May be considered for moderate weight-management goals, with clinician guidance. Results vary.",
+            "significant": "May be considered for larger weight-management goals, with regular clinician check-ins. Results vary."
+          },
+          "social": "Results vary by patient."
+        },
+        "metabolic": {
+          "tag": "Health & Vitality Plan",
+          "name": "Total Body Reset Plan",
+          "peptides": "Tirzepatide + Vitamin Support",
+          "icon": "fa-heartbeat",
+          "desc": "A medical evaluation of metabolic health and, if clinically appropriate, a treatment plan.",
+          "goalModifiers": {
+            "moderate": "Your provider will evaluate possible causes and discuss options. Results vary.",
+            "significant": "A comprehensive evaluation of health markers and weight-management options. Results vary."
+          },
+          "social": "Results vary by patient."
+        }
+      },
+      "timelineMap": {
+        "no": "12–16 weeks (Standard Doctor Plan)",
+        "yes": "8–12 weeks (Shorter Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for GLP-1 Care?",
+      "intro": "GLP-1 treatments are prescription medications. A licensed provider reviews your health history to decide whether treatment is appropriate for you.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Stubborn Fat",
+          "detail": "Adults interested in medical weight management who have not reached their goals with diet and exercise alone."
+        },
+        {
+          "label": "Constant Cravings",
+          "detail": "Anyone tired of thinking about food, snacking at night, or feeling hungry all day."
+        },
+        {
+          "label": "Stuck Metabolism",
+          "detail": "People who exercise or diet but cannot get weight off."
+        },
+        {
+          "label": "Want Muscle Saved",
+          "detail": "You want a plan that includes nutrition and strength guidance."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for a doctor-prescribed plan with regular check-ins."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Weekly Doctor Treatments",
+      "sectionSubheadline": "Prescription GLP-1 options (including semaglutide and tirzepatide), tailored to you after a medical consultation. Some medications may be compounded; compounded medications are not FDA-approved. Availability depends on clinical eligibility and pharmacy fulfillment.",
+      "items": [
+        {
+          "icon": "fa-weight-scale",
+          "name": "Semaglutide Protocol",
+          "tag": "Most Popular",
+          "description": "Prescription GLP-1 treatment that acts on appetite signaling. Given as a weekly injection, as determined by your provider."
+        },
+        {
+          "icon": "fa-fire",
+          "name": "Tirzepatide Protocol",
+          "tag": "Dual Action",
+          "description": "Prescription treatment that acts on both GLP-1 and GIP receptors. Given as a weekly injection, as determined by your provider."
+        },
+        {
+          "icon": "fa-dna",
+          "name": "Advanced Evaluation Protocol",
+          "tag": "Targeted Care",
+          "description": "Clinical option for patients under specialized monitoring, determined through comprehensive medical evaluation."
+        },
+        {
+          "icon": "fa-leaf",
+          "name": "B12 & Wellness Injections",
+          "tag": "Supportive Care",
+          "description": "Vitamin injections that your provider may consider as a supportive option."
+        },
+        {
+          "icon": "fa-chart-line",
+          "name": "Doctor Blood Check",
+          "tag": "Baseline Labs",
+          "description": "Lab work so your provider can review your health and decide on a starting dose."
+        },
+        {
+          "icon": "fa-utensils",
+          "name": "Simple Eating Guide",
+          "tag": "Easy Meals",
+          "description": "Eating guidance to support your nutrition during weight management."
+        }
+      ],
+      "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "How GLP-1<br><span class=\"text-primary\">Treatments Work</span>",
+      "body": "GLP-1 medications mimic a natural hormone that signals fullness to the brain and slows stomach emptying, which can reduce appetite. They are used together with nutrition and physical activity. Some GLP-1 medications are FDA-approved brand-name products, and others are compounded and not FDA-approved. Results vary.",
+      "bullets": [
+        "Prescribed by real licensed medical doctors",
+        "Simple weekly treatment done at home or in clinic",
+        "Nutrition guidance as part of your plan"
+      ],
+      "stats": [
+        {
+          "value": "Appetite",
+          "label": "May reduce appetite; results vary"
+        },
+        {
+          "value": "Easy",
+          "label": "Simple weekly doctor plan"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-brain",
+          "title": "Appetite Signaling",
+          "detail": "These medications act on pathways that signal fullness, which may reduce appetite in some patients."
+        },
+        {
+          "icon": "fa-dumbbell",
+          "title": "Nutrition Guidance",
+          "detail": "Your plan can include protein and nutrition guidance. Weight loss can include loss of lean mass, which is one reason clinician monitoring matters."
+        }
+      ]
+    },
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-fire",
+          "label": "Weight Management"
+        },
+        {
+          "icon": "fa-dumbbell",
+          "label": "Nutrition Guidance"
+        },
+        {
+          "icon": "fa-brain",
+          "label": "Appetite Support"
+        },
+        {
+          "icon": "fa-chart-line",
+          "label": "Doctor Checked"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Hunger Level",
+          "without": "Self-directed dieting",
+          "with": "Clinician-guided plan"
+        },
+        {
+          "metric": "Weight Management",
+          "without": "No medical guidance",
+          "with": "Plan tailored to you; results vary"
+        },
+        {
+          "metric": "Nutrition Guidance",
+          "without": "Often none",
+          "with": "Protein and nutrition guidance"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Unsupervised / generic",
+          "with": "Doctor-prescribed & lab-monitored"
+        },
+        {
+          "metric": "Ongoing Support",
+          "without": "Little follow-up",
+          "with": "Ongoing clinician follow-up"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Tirzepatide Plan",
+          "tag": "Most Popular",
+          "compounds": "Tirzepatide + Vitamin B12 Injection",
+          "description": "Prescription treatment combined with a vitamin B12 injection, as determined by your provider. Results vary."
+        },
+        {
+          "name": "Essential Weight Loss Plan",
+          "tag": "Great Starter",
+          "compounds": "Semaglutide + Eating Guide",
+          "description": "GLP-1 prescription paired with simple daily meal guidance, as determined by your provider. Results vary."
+        },
+        {
+          "name": "Advanced Management Protocol",
+          "tag": "Strict Monitoring",
+          "compounds": "Prescription Medication + Doctor Labs",
+          "description": "Specialized care through regular clinical evaluation and laboratory studies."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's prescription for GLP-1 treatments?",
+        "answer": "Yes. All GLP-1 treatments are prescription medications. You will consult with our licensed medical doctor or healthcare provider who evaluates your health history to determine candidacy and prescribe the right plan for you."
+      },
+      {
+        "question": "How do GLP-1 weight loss treatments work?",
+        "answer": "GLP-1 medications mimic a natural hormone involved in appetite and digestion. This can reduce appetite and slow stomach emptying, so some patients feel full sooner and eat less. Results vary."
+      },
+      {
+        "question": "Will I lose muscle while losing weight?",
+        "answer": "Weight loss can include loss of lean mass as well as fat. Your provider may recommend protein targets and strength activity to help support muscle, but outcomes vary."
+      },
+      {
+        "question": "How do I get started?",
+        "answer": "Simply call our clinic or book an appointment online! You will talk with a licensed doctor who will review your health, answer your questions, and start your custom plan."
+      },
+      {
+        "question": "What is the difference between semaglutide and tirzepatide?",
+        "answer": "Both medications mimic gut hormones that help control appetite and blood sugar. Semaglutide acts on the GLP-1 receptor. Tirzepatide acts on both the GLP-1 and GIP receptors. Your provider chooses between them based on your health history, your goals and how you respond, and neither is right for everyone."
+      },
+      {
+        "question": "Are compounded GLP-1 medications FDA-approved?",
+        "answer": "No. Compounded medications are prepared by a licensed pharmacy for an individual patient and are not FDA-approved. FDA-approved versions are sold under brand names. Your provider will explain which options are available to you and how they differ in sourcing and cost."
+      },
+      {
+        "question": "Who qualifies for medical weight loss?",
+        "answer": "Eligibility is a clinical decision. FDA-approved weight-management labeling for these medications generally covers adults with a body mass index (BMI) of 30 or higher, or 27 or higher with a weight-related condition such as high blood pressure or type 2 diabetes. Your provider reviews your history, medications and labs before recommending any plan."
+      }
+    ],
+    "providerLine": "Services provided by <a href=\"/team\">Sean Worix, PA-C</a> under the medical direction of <a href=\"/team\">Micah Andrew Craig, M.D.</a>",
+    "localArea": {
+      "headline": "Medical Weight Loss in St. Petersburg, FL",
+      "body": "<p>OVI Wellness provides physician-led weight loss care at <strong>5029 Central Ave, Room 2, St. Petersburg, FL 33710</strong>, in Pinellas County. Our weight loss clinic serves St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area for GLP-1 evaluations, lab work and follow-up visits.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "hormone-optimization",
+    "type": "core",
+    "tabLabel": "Hormone Optimization",
+    "href": "hormone-optimization",
+    "title": "Individualized Evaluation and Treatment for Clinically Significant Hormone Deficiency",
+    "lead": "Tired of feeling worn out? A licensed clinician evaluates symptoms, medical history, examination findings, and laboratory results to determine whether hormone therapy is appropriate.",
+    "description": "Symptoms such as fatigue, weight gain and low drive can have many causes, including low hormone levels. A licensed clinician evaluates your symptoms, history and lab results to decide whether hormone therapy is appropriate. Results vary.",
+    "icon": "fa-syringe",
+    "delay": "0s",
+    "features": [
+      "Evaluation for fatigue & low energy",
+      "Potential treatment goals may include improvement in symptoms.",
+      "Evaluation for sleep & mood concerns",
+      "Supervised by licensed clinicians"
+    ],
+    "image": "assets/images/photos/trt-therapy.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "TRT & Hormone Therapy in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Doctor-led TRT and bioidentical hormone therapy for men and women in St. Petersburg, FL. Lab-based dosing, ongoing monitoring. Book a consult.",
+    "heroHeadline": "Hormone Therapy<br><span class=\"text-primary\">Under Physician Care</span>",
+    "heroTitle": "TRT & Hormone Therapy in St. Petersburg, FL",
+    "heroSubheadline": "Prescription TRT & Bio-Identical Hormone therapy, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best Hormone Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your biggest daily struggle?",
+        "sub": "Pick what you want to fix first.",
+        "options": [
+          {
+            "value": "energy",
+            "icon": "fa-battery-quarter",
+            "title": "Low Energy & Brain Fog",
+            "desc": "Feeling tired all day with midday energy crashes."
+          },
+          {
+            "value": "libido",
+            "icon": "fa-fire",
+            "title": "Low Drive & Passion",
+            "desc": "Want to bring back intimacy, drive, and confidence."
+          },
+          {
+            "value": "muscle",
+            "icon": "fa-dumbbell",
+            "title": "Stubborn Weight & Muscle Loss",
+            "desc": "Hard to build muscle or lose belly fat."
+          }
+        ]
+      },
+      "step2": {
+        "question": "How long have you felt this way?",
+        "sub": "Helps our doctor choose your starting plan.",
+        "options": [
+          {
+            "value": "months",
+            "icon": "fa-calendar",
+            "title": "A Few Months",
+            "desc": "I recently started feeling tired or weak."
+          },
+          {
+            "value": "years",
+            "icon": "fa-calendar-alt",
+            "title": "A Few Years",
+            "desc": "I have felt low on energy for a long time."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Have you had your hormone levels tested recently?",
+        "sub": "Helps our doctor guide your bloodwork order.",
+        "options": [
+          {
+            "value": "yes",
+            "icon": "fa-vial",
+            "title": "Yes, I Have",
+            "desc": "I had bloodwork done in the last 6 months."
+          },
+          {
+            "value": "no",
+            "icon": "fa-times",
+            "title": "Not Yet",
+            "desc": "I need our doctor to order my simple lab test."
+          }
+        ]
+      },
+      "protocols": {
+        "energy": {
+          "tag": "Recommended Energy Plan",
+          "name": "Total Vitality & Energy Reset",
+          "peptides": "Doctor-Prescribed Bio-Identical Therapy",
+          "icon": "fa-battery-quarter",
+          "desc": "A doctor-guided evaluation and, if clinically appropriate, a treatment plan for patients with symptoms of low energy and suspected hormone imbalance.",
+          "goalModifiers": {
+            "yes": "Our doctor will review your labs right away to build your custom treatment dose.",
+            "no": "We will order a quick baseline blood test to check your levels before starting."
+          },
+          "social": "Results vary by patient."
+        },
+        "libido": {
+          "tag": "Intimacy & Confidence Plan",
+          "name": "Sexual Health Support Plan",
+          "peptides": "Prescription Hormone & Vitality Therapy",
+          "icon": "fa-fire",
+          "desc": "A doctor-guided evaluation and, if clinically appropriate, a treatment plan for patients with low drive or related concerns.",
+          "goalModifiers": {
+            "yes": "We will review your recent labs to start your plan fast.",
+            "no": "Our doctor will order a simple blood check to pinpoint your exact needs."
+          },
+          "social": "Results vary by patient."
+        },
+        "muscle": {
+          "tag": "Strength & Lean Muscle Plan",
+          "name": "Strong Body & Fat Burn Reset",
+          "peptides": "TRT & Bio-Identical Growth Support",
+          "icon": "fa-dumbbell",
+          "desc": "A doctor-guided evaluation and, if clinically appropriate, a treatment plan for patients with concerns about muscle, body composition or recovery.",
+          "goalModifiers": {
+            "yes": "Your recent labs will help our doctor decide whether treatment is appropriate and, if so, set a starting dose.",
+            "no": "Our doctor will get your simple bloodwork done to check your testosterone and energy markers."
+          },
+          "social": "Results vary by patient."
+        }
+      },
+      "timelineMap": {
+        "months": "8–12 weeks (Standard Doctor Plan)",
+        "years": "12–16 weeks (Extended Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Hormone Care?",
+      "intro": "Hormone therapy is prescribed only after a licensed clinician reviews your symptoms, history and bloodwork. Whether it is appropriate for you is a clinical decision.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Feeling Worn Out",
+          "detail": "Adults struggling with daily fatigue, brain fog, low drive, or stubborn weight."
+        },
+        {
+          "label": "Low Hormone Levels",
+          "detail": "Anyone with low testosterone, thyroid, or energy hormones confirmed by simple bloodwork."
+        },
+        {
+          "label": "Unsuccessful Supplements",
+          "detail": "People who tried over-the-counter vitamins or workouts without getting real results."
+        },
+        {
+          "label": "Want Muscle & Energy",
+          "detail": "Men and women interested in support for muscle, body composition and energy, as clinically appropriate."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for doctor-prescribed care with regular blood checks and check-ins."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed treatments tailored to your body after a medical blood check.",
+      "items": [
+        {
+          "icon": "fa-syringe",
+          "name": "Testosterone Therapy (TRT)",
+          "tag": "Most Popular",
+          "description": "Testosterone treatment for men with symptoms and lab results consistent with low testosterone, calibrated and monitored by a licensed clinician."
+        },
+        {
+          "icon": "fa-venus",
+          "name": "Women's Bio-Identical HRT",
+          "tag": "For Women",
+          "description": "Bio-identical estrogen and progesterone therapy for women with symptoms such as mood changes or night sweats, when clinically appropriate."
+        },
+        {
+          "icon": "fa-vial",
+          "name": "Peptide Support Options",
+          "tag": "Cell Recovery",
+          "description": "Peptide options your provider may consider alongside your plan, when clinically appropriate."
+        },
+        {
+          "icon": "fa-heart",
+          "name": "Sexual Wellness Therapy",
+          "tag": "Wellness Support",
+          "description": "Prescription options for men and women with sexual health concerns, when clinically appropriate."
+        },
+        {
+          "icon": "fa-shield-alt",
+          "name": "Thyroid & Adrenal Balance",
+          "tag": "Energy Core",
+          "description": "Evaluation of thyroid and adrenal concerns and, when clinically appropriate, treatment."
+        },
+        {
+          "icon": "fa-flask",
+          "name": "Doctor Blood Check",
+          "tag": "Baseline Labs",
+          "description": "Simple lab tests so your doctor can check your hormone levels and, if treatment is appropriate, set a starting dose."
+        }
+      ],
+      "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "How Hormone Therapy<br><span class=\"text-primary\">Differs From Supplements</span>",
+      "body": "Hormones are chemical messengers that help regulate many body functions, and levels can change with age. When lab results and symptoms point to a deficiency, a licensed clinician may consider hormone therapy. Some hormone preparations used here are compounded and are not FDA-approved. Results vary.",
+      "bullets": [
+        "Prescribed by real licensed medical doctors",
+        "Bio-identical options when clinically appropriate",
+        "Regular lab monitoring as determined by your provider"
+      ],
+      "stats": [
+        {
+          "value": "Individual",
+          "label": "Timelines and results vary by person"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "Simple",
+          "label": "Tailored to your bloodwork"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-vial",
+          "title": "Based On Your Bloodwork",
+          "detail": "Dosing is determined by your provider based on your symptoms, history and lab results."
+        },
+        {
+          "icon": "fa-shield-alt",
+          "title": "Bio-Identical Options",
+          "detail": "Bio-identical hormones have the same molecular structure as hormones your body makes. Some are FDA-approved products and some are compounded, and compounded products are not FDA-approved."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Are these synthetic steroids?",
+        "reality": "No. Bio-identical hormones have the same molecular structure as the hormones your body makes. Your provider sets a dose based on your labs and monitors your levels over time."
+      },
+      {
+        "myth": "Do I have to stay on this forever?",
+        "reality": "Duration depends on your diagnosis and clinical goals. Hormone therapy is often long-term, and your provider will review the plan with you, including what to expect if you stop."
+      },
+      {
+        "myth": "How is hormone therapy monitored?",
+        "reality": "Hormone therapy is prescribed by a licensed clinician after an evaluation and monitored with regular lab checks. All hormone therapies carry risks, which your provider will discuss with you. Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness, or quality."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-bolt",
+          "label": "Energy"
+        },
+        {
+          "icon": "fa-brain",
+          "label": "Focus"
+        },
+        {
+          "icon": "fa-dumbbell",
+          "label": "Body Composition"
+        },
+        {
+          "icon": "fa-moon",
+          "label": "Sleep"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Daily Energy",
+          "without": "Underlying causes not evaluated",
+          "with": "Symptoms, history and labs reviewed"
+        },
+        {
+          "metric": "Muscle & Body Fat",
+          "without": "No clinical guidance",
+          "with": "Plan set by a licensed clinician"
+        },
+        {
+          "metric": "Mental Clarity",
+          "without": "Self-directed supplements",
+          "with": "Lab-based evaluation"
+        },
+        {
+          "metric": "Sleep Quality",
+          "without": "No medical review",
+          "with": "Individualized plan; results vary"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Unmonitored / OTC pills",
+          "with": "Doctor-prescribed & blood checked"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Male Performance Plan",
+          "tag": "Most Popular",
+          "compounds": "TRT + Recovery Peptide Stack",
+          "description": "Combines testosterone therapy with peptide options when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Women's Balance Plan",
+          "tag": "For Women",
+          "compounds": "Estrogen + Progesterone + Low-Dose T",
+          "description": "Female hormone therapy for women with symptoms such as mood changes or low energy, when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Complete Longevity Reset Plan",
+          "tag": "Full Audit",
+          "compounds": "Full Hormone Panel + Thyroid Support",
+          "description": "Comprehensive evaluation guided by full doctor-reviewed bloodwork."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's prescription for hormone therapy?",
+        "answer": "Yes. All hormone optimization treatments are prescription medications. You will consult with our licensed medical doctor who reviews your health history and bloodwork before prescribing a custom plan tailored to your body."
+      },
+      {
+        "question": "What does the doctor-guided hormone program include?",
+        "answer": "Your program includes direct consultations with our board-certified medical doctor, full baseline and follow-up blood tests, custom hormone preparations (some are compounded and are not FDA-approved), and ongoing medical check-ins."
+      },
+      {
+        "question": "When might I notice changes from hormone therapy?",
+        "answer": "Timelines vary by person, hormone and dose. Your provider will monitor your symptoms and labs and adjust your plan. Results vary and are not guaranteed."
+      },
+      {
+        "question": "Is hormone therapy appropriate for both men and women?",
+        "answer": "Hormone therapy is prescribed for men and women when symptoms and lab results support it, and the treatment differs for each. Every hormone therapy has risks and is not right for everyone. Your provider will review your history and risks with you and monitor your labs during treatment."
+      },
+      {
+        "question": "What side effects are possible, and is this the same as using steroids?",
+        "answer": "Hormone therapy prescribed by a clinician is not the same as anabolic steroid use. Side effects are possible with any hormone therapy and depend on the hormone, the dose and your health. Your provider will explain the risks, calibrate your dose to your lab results and monitor you with regular check-ins and lab work."
+      },
+      {
+        "question": "How do I get started with hormone optimization?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will order a quick blood test, review your results, and launch your personalized vitality plan."
+      },
+      {
+        "question": "Are compounded hormones FDA-approved?",
+        "answer": "Some hormone therapies are FDA-approved products, and some are compounded. Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs. Your provider will explain which option is being prescribed and the risks of each."
+      }
+    ],
+    "providerLine": "Services provided by <a href=\"/team\">Sean Worix, PA-C</a> under the medical direction of <a href=\"/team\">Micah Andrew Craig, M.D.</a>",
+    "localArea": {
+      "headline": "TRT and Hormone Optimization in St. Petersburg, FL",
+      "body": "<p>OVI Wellness is a physician-led TRT and hormone optimization clinic at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County. Care starts with a medical history, a symptom review and lab work, and treatment is considered only when your results and your provider's evaluation support it. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "iv-wellness",
+    "type": "additional",
+    "tabLabel": "IV & Wellness",
+    "href": "iv-wellness",
+    "title": "IV Hydration and Nutrient Therapy",
+    "lead": "Bypass slow stomach pills and get hydration and nutrient support delivered straight to your bloodstream.",
+    "description": "Get pure vitamins, antioxidants, and super-hydration delivered straight to your bloodstream. IV therapy can provide fluids and selected nutrients directly into the bloodstream. Clinical effects and treatment time vary by formulation and patient.",
+    "icon": "fa-tint",
+    "delay": "-5s",
+    "features": [
+      "Hydration & nutrient support",
+      "Nutrient support",
+      "Delivered directly into the bloodstream",
+      "Relax in our luxury medical suite"
+    ],
+    "image": "",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "IV Therapy & Myers' Cocktail in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Doctor-guided IV vitamin therapy in St. Petersburg, FL: Myers' Cocktail, glutathione and vitamin shots, with a medical screening first.",
+    "heroHeadline": "Hydration &<br><span class=\"text-primary\">Nutrient Support</span>",
+    "heroTitle": "IV Vitamin Therapy in St. Petersburg, FL",
+    "heroSubheadline": "Prescription IV Drips, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best IV Drip Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your main goal today?",
+        "sub": "Pick what you want to fix first.",
+        "options": [
+          {
+            "value": "energy",
+            "icon": "fa-bolt",
+            "title": "Energy & Mental Clarity",
+            "desc": "Want to turn off brain fog, tiredness, and afternoon crashes."
+          },
+          {
+            "value": "recovery",
+            "icon": "fa-first-aid",
+            "title": "Fast Athletic Recovery",
+            "desc": "Bounce back quickly from intense workouts or physical stress."
+          },
+          {
+            "value": "immunity",
+            "icon": "fa-shield-alt",
+            "title": "Immune Boost Shield",
+            "desc": "Feeling run down, traveling, or wanting super illness defense."
+          }
+        ]
+      },
+      "step2": {
+        "question": "Have you tried IV vitamin drips before?",
+        "sub": "Helps our doctor guide your infusion dose.",
+        "options": [
+          {
+            "value": "first",
+            "icon": "fa-star",
+            "title": "First Time",
+            "desc": "I am new to IV vitamin therapy."
+          },
+          {
+            "value": "regular",
+            "icon": "fa-sync",
+            "title": "Yes, I Have",
+            "desc": "I get IV drips as part of my routine."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Would you like a Glutathione detox booster?",
+        "sub": "Glutathione is our top antioxidant push for deep detox and cell defense.",
+        "options": [
+          {
+            "value": "yes",
+            "icon": "fa-brain",
+            "title": "Yes, Add Glutathione",
+            "desc": "Want deep detox, antioxidant power, and cell protection."
+          },
+          {
+            "value": "no",
+            "icon": "fa-times",
+            "title": "Standard Drip",
+            "desc": "Just need standard vitamins, minerals, and hydration."
+          }
+        ]
+      },
+      "protocols": {
+        "energy": {
+          "tag": "Recommended Energy Drip",
+          "name": "The Total Energy & Brain Reset",
+          "peptides": "Prescription Myers' Cocktail + B-Complex + Glutathione",
+          "icon": "fa-bolt",
+          "desc": "A doctor-prescribed IV option with vitamins and minerals delivered through a vein, which your provider may consider for hydration and nutrient support.",
+          "goalModifiers": {
+            "yes": "Includes high-dose B-Complex and Glutathione push for maximum energy and mental focus.",
+            "no": "Loaded with B-Complex, Vitamin C, and electrolytes for clean, lasting daily energy."
+          },
+          "social": "Results vary by patient."
+        },
+        "recovery": {
+          "tag": "Athletic & Detox Drip",
+          "name": "The Recovery & Hydration Support Plan",
+          "peptides": "Prescription Glutathione + Amino Acids + Electrolytes",
+          "icon": "fa-first-aid",
+          "desc": "IV hydration with amino acids and electrolytes that your provider may consider for hydration and recovery support.",
+          "goalModifiers": {
+            "yes": "Your provider may discuss adding glutathione. Evidence for glutathione IVs in healthy adults is limited.",
+            "no": "Amino acids and electrolytes for hydration and recovery support."
+          },
+          "social": "114 local athletes and active patients run this recovery drip."
+        },
+        "immunity": {
+          "tag": "Immune Shield Drip",
+          "name": "The Super Immune Defense Drip",
+          "peptides": "High-Dose Vitamin C + Zinc + Myers' Cocktail",
+          "icon": "fa-shield-alt",
+          "desc": "Vitamin C and minerals your provider may consider for nutrient support. IV vitamins do not prevent or treat illness.",
+          "goalModifiers": {
+            "yes": "Combines Vitamin C with immune-support nutrients, when your provider finds it appropriate.",
+            "no": "Vitamin C and zinc, if your provider finds it appropriate."
+          },
+          "social": "95 patients choose this immune shield when feeling run down."
+        }
+      },
+      "timelineMap": {
+        "first": "45 minutes (Typical session length)",
+        "regular": "2–4 weeks (Cumulative vitality plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for IV Care?",
+      "intro": "IV therapy delivers vitamins, minerals and fluids directly into the bloodstream under the supervision of licensed doctors. Whether it is appropriate for you is decided after a health review. Results vary.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Tired & Brain Fog",
+          "detail": "Adults struggling with midday crashes, slow mornings, or poor sleep."
+        },
+        {
+          "label": "Active Athletes",
+          "detail": "People interested in hydration support after workouts."
+        },
+        {
+          "label": "Frequent Travelers",
+          "detail": "Anyone fighting jet lag, dry air, or travel bugs from flying."
+        },
+        {
+          "label": "Immune Defense Needed",
+          "detail": "People interested in nutrient support during travel or cold season."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for doctor-prescribed vitamin infusions in a comfortable clinic suite."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed IV infusions tailored to your body in a luxury medical suite.",
+      "items": [
+        {
+          "icon": "fa-shield-virus",
+          "name": "High-Dose Vitamin C Infusion",
+          "tag": "Immune Defense",
+          "description": "Doctor-prescribed high-dose Vitamin C infusion, when clinically appropriate."
+        },
+        {
+          "icon": "fa-star",
+          "name": "Glutathione Push",
+          "tag": "Master Antioxidant",
+          "description": "Intravenous glutathione, an antioxidant the body makes, when clinically appropriate. Glutathione given by IV is generally compounded and not FDA-approved."
+        },
+        {
+          "icon": "fa-tint",
+          "name": "Myers' Cocktail Drip",
+          "tag": "Most Popular",
+          "description": "A commonly used IV drip with Magnesium, B-Vitamins, Vitamin C, and Calcium for hydration and nutrient support."
+        },
+        {
+          "icon": "fa-dumbbell",
+          "name": "Athletic Recovery Drip",
+          "tag": "Muscle Rebound",
+          "description": "Amino acids and electrolytes for hydration and recovery support after exercise."
+        },
+        {
+          "icon": "fa-shield-alt",
+          "name": "Immune Fortification Drip",
+          "tag": "Illness Shield",
+          "description": "High-dose Vitamin C, Zinc, and B12 infusion, when clinically appropriate."
+        },
+        {
+          "icon": "fa-syringe",
+          "name": "Doctor Vitamin Shots",
+          "tag": "Short Session",
+          "description": "Quick B12 or D3 intramuscular shots when you want nutrient support without sitting for a full drip."
+        }
+      ],
+      "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "How IV Therapy<br><span class=\"text-primary\">Differs From Vitamin Pills</span>",
+      "body": "When you swallow vitamin pills, your stomach breaks them down first. IV therapy delivers nutrients directly into your bloodstream, supporting hydration and nutrient levels.",
+      "bullets": [
+        "Delivered directly into the bloodstream. This does not guarantee absorption or clinical benefit.",
+        "Compounded fresh & prescribed by licensed medical doctors",
+        "Administered by registered nurses in a relaxing clinic suite"
+      ],
+      "stats": [
+        {
+          "value": "Direct",
+          "label": "Delivered into the bloodstream"
+        },
+        {
+          "value": "45m",
+          "label": "Average drip session time"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-microscope",
+          "title": "Bypasses Stomach Breakdown",
+          "detail": "IV drips bypass digestion so nutrients enter your bloodstream directly."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "Direct Vascular Delivery",
+          "detail": "Intravenous drips deliver nutrients directly into your bloodstream."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Does an IV drip hurt?",
+        "reality": "No. Our experienced registered nurses use tiny needles and gentle techniques so you barely feel a pinch. You can relax, read, or watch TV during your drip."
+      },
+      {
+        "myth": "Aren't oral vitamin pills enough?",
+        "reality": "No. Oral vitamins must pass through digestion first, while IV drips deliver nutrients directly into your bloodstream for hydration and nutrient support."
+      },
+      {
+        "myth": "How is IV therapy supervised?",
+        "reality": "Every drip is prescribed by a licensed doctor and administered by trained registered nurses. IV therapy carries risks, such as infection, vein irritation or allergic reaction, which your provider will discuss with you. Some formulations are compounded and are not FDA-approved."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-bolt",
+          "label": "Direct Delivery"
+        },
+        {
+          "icon": "fa-tint",
+          "label": "Full Hydration"
+        },
+        {
+          "icon": "fa-star",
+          "label": "Hydration Support"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Doctor Checked"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Delivery Route",
+          "without": "Varies with digestion",
+          "with": "Delivered directly into the bloodstream"
+        },
+        {
+          "metric": "Delivery",
+          "without": "Digestion required",
+          "with": "Infused during your visit"
+        },
+        {
+          "metric": "Antioxidant Delivery",
+          "without": "Digested first",
+          "with": "Delivered intravenously"
+        },
+        {
+          "metric": "Rehydration Speed",
+          "without": "Slow drinking water",
+          "with": "Direct hydration support"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Unverified store pills",
+          "with": "Licensed doctor & RN care"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Vitamin & Glutathione Drip",
+          "tag": "Most Popular",
+          "compounds": "Myers' Cocktail + Glutathione Push",
+          "description": "An IV drip pairing a Myers’-style vitamin blend with glutathione, when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Antioxidant & Vitamin Drip",
+          "tag": "Cell Reset",
+          "compounds": "High-Dose Vitamin C + B-Complex + Glutathione",
+          "description": "A vitamin drip paired with antioxidants, when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Athletic Rebound Stack",
+          "tag": "Recovery Support",
+          "compounds": "Athletic Recovery IV + B12 Injection",
+          "description": "Amino acids, electrolytes, and B12 for hydration and recovery support."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's consultation before getting an IV drip?",
+        "answer": "Yes. All IV vitamin infusions are prescribed medical treatments. You will complete a quick health review with our licensed medical doctor so your drip can be customized to you."
+      },
+      {
+        "question": "What does the doctor-guided IV program include?",
+        "answer": "Your program includes a medical consultation, custom compounded IV vitamins prepared fresh, comfortable seating in our luxury medical suite, and professional administration by registered nurses."
+      },
+      {
+        "question": "How long does an IV drip session take?",
+        "answer": "Most standard IV vitamin drips take 30 to 45 minutes, allowing your body to absorb every drop comfortably."
+      },
+      {
+        "question": "How often should I get IV vitamin therapy?",
+        "answer": "Most wellness patients visit once or twice a month for high energy and immune health. Active athletes or those recovering from illness often get weekly drips."
+      },
+      {
+        "question": "How are IV infusions supervised?",
+        "answer": "All infusions are prescribed by licensed doctors, prepared by a pharmacy, and administered by trained registered nurses. IV therapy carries risks, and your provider will review them with you. Some formulations are compounded and are not FDA-approved."
+      },
+      {
+        "question": "How do I get started with IV therapy?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our medical team will prepare your custom drip!"
+      },
+      {
+        "question": "Is glutathione IV therapy FDA-approved?",
+        "answer": "Glutathione given by IV or injection at wellness clinics is generally compounded by a pharmacy, and compounded drugs are not FDA-approved. Research on glutathione IVs in healthy adults is limited, so your provider reviews your history, medications and goals before recommending it and explains what to expect. Results vary."
+      }
+    ],
+    "localArea": {
+      "headline": "IV Therapy in St. Petersburg, FL",
+      "body": "<p>OVI Wellness offers IV therapy and vitamin injections at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County, after a medical screening with a licensed provider. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "peptides",
+    "type": "core",
+    "tabLabel": "Peptide Therapy",
+    "href": "peptides",
+    "title": "Peptide-Related Consultation",
+    "lead": "Clinical evaluation to support the body's natural processes related to joint well-being and cellular recovery.",
+    "description": "Peptide therapy is a prescription option that a licensed clinician may consider for patients interested in support for joint comfort, recovery, sleep and body composition. Whether it is appropriate for you is decided after a medical evaluation. Results vary.",
+    "icon": "fa-vial",
+    "delay": "-2s",
+    "features": [
+      "Support for joint, tendon & muscle recovery",
+      "Support for restful sleep",
+      "Support for gut & immune health",
+      "Supervised by licensed clinicians"
+    ],
+    "image": "assets/images/photos/peptide-therapy.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "Peptide Therapy Clinic in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Doctor-prescribed peptide therapy in St. Petersburg, FL for recovery, sleep and body composition, with labs and medical monitoring. Book a consult.",
+    "heroHeadline": "Peptide Therapy<br><span class=\"text-primary\">Under Physician Care</span>",
+    "heroTitle": "Peptide Therapy in St. Petersburg, FL",
+    "heroSubheadline": "Prescription Peptide protocols, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find the Right Care Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your biggest daily struggle?",
+        "sub": "Pick what you want to fix first.",
+        "options": [
+          {
+            "value": "pain",
+            "icon": "fa-crutch",
+            "title": "Joint & Muscle Pain",
+            "desc": "Sore joints, slow injury healing, or morning stiffness."
+          },
+          {
+            "value": "performance",
+            "icon": "fa-stopwatch",
+            "title": "Slow Workout Recovery",
+            "desc": "Stuck on progress, slow to bounce back after exercise."
+          },
+          {
+            "value": "energy",
+            "icon": "fa-battery-quarter",
+            "title": "Fatigue & Low Energy",
+            "desc": "Tired all day, poor sleep, or brain fog."
+          },
+          {
+            "value": "body",
+            "icon": "fa-fire",
+            "title": "Body Composition",
+            "desc": "Holding extra weight despite eating clean and exercising."
+          }
+        ]
+      },
+      "step2": {
+        "question": "How long have you felt this way?",
+        "sub": "Helps our doctor choose your starting plan.",
+        "options": [
+          {
+            "value": "short",
+            "icon": "fa-calendar",
+            "title": "Under 3 Months",
+            "desc": "Recent issue or new workout injury."
+          },
+          {
+            "value": "medium",
+            "icon": "fa-calendar-alt",
+            "title": "3–12 Months",
+            "desc": "Has been bothering me for several months."
+          },
+          {
+            "value": "long",
+            "icon": "fa-calendar-check",
+            "title": "1+ Years",
+            "desc": "Long-term joint pain or chronic fatigue."
+          }
+        ]
+      },
+      "step3": {
+        "question": "What is your main goal right now?",
+        "sub": "Helps set a clear timeline for your results.",
+        "options": [
+          {
+            "value": "train",
+            "icon": "fa-dumbbell",
+            "title": "Get Back to Workouts",
+            "desc": "Move without pain and exercise with full strength."
+          },
+          {
+            "value": "muscle",
+            "icon": "fa-chart-line",
+            "title": "Build Lean Muscle",
+            "desc": "Gain functional strength and recover faster."
+          },
+          {
+            "value": "feel",
+            "icon": "fa-brain",
+            "title": "Wake Up Energized",
+            "desc": "Enjoy deep sleep, clear focus, and high energy."
+          },
+          {
+            "value": "fat",
+            "icon": "fa-weight",
+            "title": "Support Fat Loss",
+            "desc": "Support fat loss while keeping strong muscle."
+          }
+        ]
+      },
+      "protocols": {
+        "pain": {
+          "tag": "Recommended Joint Support Plan",
+          "name": "Joint & Tissue Support Plan",
+          "peptides": "Options selected per clinical protocol",
+          "icon": "fa-shield-alt",
+          "desc": "A doctor-prescribed option your provider may consider for joint, tendon and muscle recovery, if it is clinically appropriate.",
+          "goalModifiers": {
+            "train": "May be considered by your provider as part of a plan to support a return to activity.",
+            "muscle": "May be considered as part of a plan to support recovery and muscle rebuilding.",
+            "feel": "May be considered as part of a plan to support joint comfort and rest.",
+            "fat": "May be considered as part of a plan to help you stay active."
+          },
+          "social": "Results vary by patient."
+        },
+        "performance": {
+          "tag": "Strength & Growth Plan",
+          "name": "Performance & Recovery Support Plan",
+          "peptides": "Clinical and metabolic options",
+          "icon": "fa-dumbbell",
+          "desc": "A prescription option your provider may consider for patients interested in support for lean muscle, recovery and strength, if clinically appropriate.",
+          "goalModifiers": {
+            "train": "May be considered by your provider as part of a plan to support training and recovery.",
+            "muscle": "May be considered as part of a plan to support lean muscle goals.",
+            "feel": "May be considered as part of a plan to support sleep and energy.",
+            "fat": "May be considered alongside diet and exercise for body-composition goals."
+          },
+          "social": "Results vary by patient."
+        },
+        "energy": {
+          "tag": "Cellular Energy Plan",
+          "name": "Energy & Focus Support Plan",
+          "peptides": "Cellular Energy & Recovery Protocol",
+          "icon": "fa-bolt",
+          "desc": "A prescription option your provider may consider for patients dealing with fatigue or low energy, after other possible causes are evaluated.",
+          "goalModifiers": {
+            "train": "May be considered as part of a plan to support endurance and training.",
+            "muscle": "May be considered as part of a plan to support recovery after training.",
+            "feel": "May be considered as part of a plan to support energy and mental clarity.",
+            "fat": "May be considered as part of a plan alongside diet and exercise."
+          },
+          "social": "Results vary by patient."
+        },
+        "body": {
+          "tag": "Body Composition Plan",
+          "name": "Lean Muscle & Body Composition Support",
+          "peptides": "Protocols selected after clinical evaluation",
+          "icon": "fa-fire",
+          "desc": "A prescription option your provider may consider alongside nutrition and exercise for body-composition goals.",
+          "goalModifiers": {
+            "train": "May be considered as part of a plan to support training.",
+            "muscle": "May be considered alongside diet and exercise for body-composition goals.",
+            "feel": "May be considered as part of a plan to support sleep and daily focus.",
+            "fat": "Designed for body-composition goals alongside diet and exercise."
+          },
+          "social": "Results vary by patient."
+        }
+      },
+      "timelineMap": {
+        "short": "6–8 weeks (Shorter Plan)",
+        "medium": "8–12 weeks (Standard Doctor Plan)",
+        "long": "12–16 weeks (Extended Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Peptide Care?",
+      "intro": "Peptide therapy is prescribed only after an evaluation by a licensed clinician, who may order bloodwork first. Whether it is appropriate for you is a clinical decision.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Joint & Muscle Pain",
+          "detail": "Adults dealing with joint stiffness, slow injury healing, or tendon pain."
+        },
+        {
+          "label": "Tired & Slow Recovery",
+          "detail": "Anyone taking days to recover from exercise or feeling constantly worn out."
+        },
+        {
+          "label": "Tried OTC Supplements",
+          "detail": "People who took store vitamins or joint pills without getting real relief."
+        },
+        {
+          "label": "Want Muscle & Deep Sleep",
+          "detail": "Active men and women interested in support for body composition, sleep, and recovery."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for doctor-prescribed care with regular check-ins."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed peptide options tailored to your body after a medical consultation.",
+      "items": [
+        {
+          "icon": "fa-running",
+          "name": "Recovery & Tissue Support",
+          "tag": "Joint Support",
+          "description": "Supports joint comfort, tissue recovery, and training response when clinically appropriate."
+        },
+        {
+          "icon": "fa-kit-medical",
+          "name": "Combination Options",
+          "tag": "Wellness",
+          "description": "Your provider may consider combined therapies based on your clinical needs."
+        },
+        {
+          "icon": "fa-dumbbell",
+          "name": "Wellness & Recovery Support",
+          "tag": "Sleep & Recovery",
+          "description": "Additional options for recovery and vitality under medical supervision."
+        },
+        {
+          "icon": "fa-bolt-lightning",
+          "name": "Body Composition Support",
+          "tag": "Body Composition",
+          "description": "Used alongside lifestyle measures to support body-composition goals."
+        },
+        {
+          "icon": "fa-battery-full",
+          "name": "Antioxidant Support",
+          "tag": "Cellular Defense",
+          "description": "Medically guided antioxidant support, when clinically appropriate."
+        },
+        {
+          "icon": "fa-flask",
+          "name": "Doctor Blood Check",
+          "tag": "Baseline Labs",
+          "description": "Simple lab work so your doctor can check your baseline health and help decide whether and how to start treatment."
+        }
+      ],
+      "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "How Peptide Therapy<br><span class=\"text-primary\">Differs From Supplements</span>",
+      "body": "Peptides are short chains of amino acids that act as signals in the body. Peptide therapy is prescribed by a licensed clinician after an evaluation, which differs from over-the-counter supplements that are not individually prescribed. The peptides prescribed here are compounded and are not FDA-approved. Whether any option is right for you is a clinical decision, and results vary.",
+      "bullets": [
+        "Prescribed by real licensed medical doctors",
+        "Prepared by a licensed compounding pharmacy",
+        "Prescribed only after a medical evaluation"
+      ],
+      "stats": [
+        {
+          "value": "Individual",
+          "label": "Timelines and results vary by person"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "Licensed",
+          "label": "Prepared by a licensed pharmacy"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-vial",
+          "title": "Compounded & Prescribed",
+          "detail": "Compounded peptides are prepared by a licensed pharmacy for an individual patient and prescribed by a licensed healthcare provider. They are not FDA-approved."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "How Peptides Work",
+          "detail": "Peptides are signaling molecules. How a given peptide acts, and whether it is appropriate for you, depends on the specific compound and your health history."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Are peptides just anabolic steroids?",
+        "reality": "No. Peptides are short chains of amino acids and are not anabolic steroids. Different peptides have different effects and risks, which your provider will review with you."
+      },
+      {
+        "myth": "Do I have to do this forever?",
+        "reality": "Not necessarily. Plan length depends on the peptide and your clinical goals, and your provider will review it with you. Results vary."
+      },
+      {
+        "myth": "How is peptide therapy supervised?",
+        "reality": "Peptide therapy is prescribed by a licensed clinician after an evaluation and monitored over time. Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness, or quality. All treatments carry risks, which your provider will discuss with you."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-bolt",
+          "label": "Recovery Support"
+        },
+        {
+          "icon": "fa-fire",
+          "label": "Body Composition"
+        },
+        {
+          "icon": "fa-brain",
+          "label": "Focus & Energy"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Doctor Checked"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "Recovery Speed",
+          "without": "Self-directed, no clinical guidance",
+          "with": "Guided by a licensed clinician"
+        },
+        {
+          "metric": "Joint Comfort",
+          "without": "Over-the-counter products only",
+          "with": "Evaluated and monitored by a clinician"
+        },
+        {
+          "metric": "Daily Energy",
+          "without": "Underlying causes not evaluated",
+          "with": "Medical history and labs reviewed"
+        },
+        {
+          "metric": "Sleep Quality",
+          "without": "No medical review",
+          "with": "Individualized plan; results vary"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Unregulated web products",
+          "with": "Doctor-prescribed & lab checked"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Joint & Tissue Support Plan",
+          "tag": "Most Popular",
+          "compounds": "Options selected per clinical protocol",
+          "description": "Combines options for joint comfort and tissue recovery."
+        },
+        {
+          "name": "Lean Muscle Support Plan",
+          "tag": "Strength Support",
+          "compounds": "Metabolic options per clinical evaluation",
+          "description": "For active adults with body-composition goals who want lean-muscle support and better sleep, when clinically appropriate."
+        },
+        {
+          "name": "Energy & Recovery Support Plan",
+          "tag": "Full Vitality",
+          "compounds": "Clinical and cellular support options",
+          "description": "Supports energy, focus and endurance under medical supervision."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's prescription for peptide therapy?",
+        "answer": "Yes. All clinical peptide protocols are prescription medications. You will consult with our licensed medical doctor who evaluates your health and orders bloodwork before prescribing your custom plan."
+      },
+      {
+        "question": "What does the doctor-guided peptide program include?",
+        "answer": "Your program includes direct medical consultations with a board-certified doctor, baseline blood testing, custom compounded peptides prepared by a licensed pharmacy, and ongoing check-ins. Compounded peptides are not FDA-approved."
+      },
+      {
+        "question": "How are peptide treatments administered?",
+        "answer": "Most peptide protocols use tiny, virtually painless subcutaneous injections using micro-needles (done at home or in clinic). Some peptides are also available as oral capsules or nasal sprays based on doctor recommendations."
+      },
+      {
+        "question": "When might I notice any changes from peptide therapy?",
+        "answer": "Timelines vary by person and by protocol. Your provider will monitor your progress over the first several weeks. Results vary."
+      },
+      {
+        "question": "Can I combine peptides with TRT or hormone therapy?",
+        "answer": "Some patients use peptides alongside TRT or hormone therapy. Whether combining them is appropriate is a clinical decision that your provider makes after reviewing your history and labs."
+      },
+      {
+        "question": "How do I get started with peptide therapy?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will review your health, order any necessary bloodwork, and start your custom healing plan."
+      },
+      {
+        "question": "Are compounded peptides FDA-approved?",
+        "answer": "No. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs. Your provider will explain the options available to you and the risks of each."
+      }
+    ],
+    "providerLine": "Services provided by <a href=\"/team\">Sean Worix, PA-C</a> under the medical direction of <a href=\"/team\">Micah Andrew Craig, M.D.</a>",
+    "localArea": {
+      "headline": "Peptide Therapy in St. Petersburg, FL",
+      "body": "<p>OVI Wellness is a physician-led peptide therapy clinic at <strong>5029 Central Ave, Room 1, St. Petersburg, FL 33710</strong>, in Pinellas County. Care starts with a medical consultation and a review of your history and goals, with lab work when your provider recommends it, and a plan is made only if peptide therapy is appropriate for you. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "regenerative-medicine",
+    "type": "additional",
+    "tabLabel": "Regenerative Medicine",
+    "href": "regenerative-medicine",
+    "title": "PRP Consultation for Selected Musculoskeletal or Aesthetic Uses",
+    "lead": "Stop letting joint stiffness, thinning hair, or low intimacy hold you back from living fully.",
+    "description": "Regenerative medicine options such as PRP use your own blood. A licensed provider evaluates whether treatment is appropriate for you. Results vary.",
+    "icon": "fa-heartbeat",
+    "delay": "-3s",
+    "features": [
+      "Relieve stubborn joint aches & stiffness",
+      "PRP options for hair & skin",
+      "Sexual wellness options",
+      "Supervised by licensed clinicians"
+    ],
+    "image": "",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "PRP & Regenerative Medicine in St. Petersburg, FL | OVI Wellness",
+    "pageDescription": "Doctor-led PRP for joints, skin and hair in St. Petersburg, FL, plus the P-Shot. Learn how PRP works and book a consultation.",
+    "heroHeadline": "Regenerative Medicine<br><span class=\"text-primary\">Under Physician Care</span>",
+    "heroTitle": "PRP & Regenerative Medicine in St. Petersburg, FL",
+    "heroSubheadline": "Prescription PRP Regenerative Protocols, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find the Right Care Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your main concern right now?",
+        "sub": "Pick what you want to fix first.",
+        "options": [
+          {
+            "value": "joint",
+            "icon": "fa-bone",
+            "title": "Joint Pain & Stiffness",
+            "desc": "Sore knees, shoulders, or chronic joint pain."
+          },
+          {
+            "value": "hair",
+            "icon": "fa-cut",
+            "title": "Hair Thinning",
+            "desc": "Want to restore scalp hair density naturally."
+          },
+          {
+            "value": "intimacy",
+            "icon": "fa-heart",
+            "title": "Intimacy & Sexual Health",
+            "desc": "P-Shot for natural drive and sensitivity."
+          }
+        ]
+      },
+      "step2": {
+        "question": "How long have you noticed this issue?",
+        "sub": "Helps our doctor choose your starting plan.",
+        "options": [
+          {
+            "value": "mild",
+            "icon": "fa-thermometer-empty",
+            "title": "Just Started (Mild)",
+            "desc": "Recent pain or early hair thinning."
+          },
+          {
+            "value": "severe",
+            "icon": "fa-thermometer-full",
+            "title": "Long-Term (Severe)",
+            "desc": "Ongoing pain or noticeable hair loss for months."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Have you tried PRP or regenerative treatments before?",
+        "sub": "Helps our doctor guide your care.",
+        "options": [
+          {
+            "value": "no",
+            "icon": "fa-times",
+            "title": "First Time",
+            "desc": "I have never tried regenerative care before."
+          },
+          {
+            "value": "yes",
+            "icon": "fa-check",
+            "title": "Yes, I Have",
+            "desc": "I have tried PRP or joint shots in the past."
+          }
+        ]
+      },
+      "protocols": {
+        "joint": {
+          "tag": "Recommended Joint Support Plan",
+          "name": "Joint Support Plan",
+          "peptides": "Prescription PRP + PRP Therapy",
+          "icon": "fa-bone",
+          "desc": "PRP uses concentrated platelets from your own blood and may be considered for some joint concerns, if clinically appropriate.",
+          "goalModifiers": {
+            "no": "Our doctor will conduct a quick knee or shoulder evaluation to set your starting dose.",
+            "yes": "Our doctor will adjust your cellular density for maximum long-term relief."
+          },
+          "social": "Results vary by patient."
+        },
+        "hair": {
+          "tag": "Hair & Scalp Plan",
+          "name": "Scalp & Hair PRP Plan",
+          "peptides": "Prescription PRP + Scalp PRP Therapy",
+          "icon": "fa-cut",
+          "desc": "PRP is used off-label for some types of hair thinning, and results vary.",
+          "goalModifiers": {
+            "no": "First-time plan designed to activate sleeping hair roots over simple sessions.",
+            "yes": "Maintenance sessions may be recommended by your provider. Results vary."
+          },
+          "social": "82 patients saw visible hair density improvements with this plan."
+        },
+        "intimacy": {
+          "tag": "Intimacy & Confidence Plan",
+          "name": "Cellular Intimacy Reset (P-Shot)",
+          "peptides": "PRP (Platelet-Rich Plasma)",
+          "icon": "fa-heart",
+          "desc": "A PRP procedure that your provider may discuss for sexual wellness concerns. Results vary and are not guaranteed.",
+          "goalModifiers": {
+            "no": "Our doctor will guide you through a comfortable, simple starting treatment.",
+            "yes": "Repeat sessions may be discussed by your provider. Results vary."
+          },
+          "social": "69 local patients completed this intimacy treatment recently."
+        }
+      },
+      "timelineMap": {
+        "mild": "4–6 weeks (Shorter Plan)",
+        "severe": "8–12 weeks (Standard Doctor Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Regenerative Care?",
+      "intro": "Regenerative treatments such as PRP use your own blood and are provided by licensed medical doctors. We check your health first to decide whether treatment is appropriate for you.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Joint Pain & Arthritis",
+          "detail": "Adults dealing with joint pain, knee or shoulder stiffness, or sports injuries."
+        },
+        {
+          "label": "Hair Thinning",
+          "detail": "Men and women interested in non-surgical options for hair thinning."
+        },
+        {
+          "label": "Intimate Wellness",
+          "detail": "Patients wanting enhanced drive, sensitivity, and stamina with targeted doctor-guided care."
+        },
+        {
+          "label": "Want Surgery Avoided",
+          "detail": "Anyone interested in non-surgical options and willing to discuss risks and alternatives."
+        },
+        {
+          "label": "Ready for Doctor Care",
+          "detail": "Looking for doctor-administered treatments in a comfortable clinic."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed regenerative treatments tailored to your body after a medical evaluation.",
+      "items": [
+        {
+          "icon": "fa-dna",
+          "name": "PRP Cellular Therapy",
+          "tag": "Most Advanced",
+          "description": "Regenerative option for joint concerns, when clinically appropriate. Results vary."
+        },
+        {
+          "icon": "fa-tint",
+          "name": "Platelet-Rich Plasma (PRP)",
+          "tag": "Natural Healing",
+          "description": "PRP concentrates platelets from your own blood and may be used for joint, hair and skin concerns, when clinically appropriate. Results vary."
+        },
+        {
+          "icon": "fa-mars",
+          "name": "P-Shot (Men's Intimacy)",
+          "tag": "For Men",
+          "description": "PRP treatment for men’s sexual wellness concerns. Results vary. Individual outcomes depend on clinical factors and are not guaranteed."
+        },
+        {
+          "icon": "fa-wand-magic-sparkles",
+          "name": "Facial PRP",
+          "tag": "Skin & Cosmetic",
+          "description": "PRP facial treatment using platelets from your own blood, for cosmetic goals. Results vary."
+        },
+        {
+          "icon": "fa-leaf",
+          "name": "Hair PRP",
+          "tag": "Thicker Hair",
+          "description": "PRP and PRP scalp treatments that awaken sleeping hair roots for thicker, fuller hair growth."
+        },
+        {
+          "icon": "fa-heartbeat",
+          "name": "Joint & Knee Recovery",
+          "tag": "Pain Relief",
+          "description": "Targeted PRP and PRP injections for knees, shoulders, and hips—so you can move without pain."
+        }
+      ]
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "How PRP Differs<br><span class=\"text-primary\">From Pain Medication</span>",
+      "body": "PRP uses platelets from your own blood, which contain growth factors and signaling proteins. Providers use PRP to support the body’s natural repair processes, and research on its effects varies by condition. Results vary.",
+      "bullets": [
+        "Prescribed & performed by licensed medical doctors",
+        "Uses your own blood when PRP is appropriate",
+        "Non-surgical, quick in-office treatments"
+      ],
+      "stats": [
+        {
+          "value": "Natural",
+          "label": "Uses your body's own growth factors"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "Your own blood",
+          "label": "PRP is made from your blood sample"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-microscope",
+          "title": "PRP From Your Own Blood",
+          "detail": "PRP uses a sample of your own blood. Procedures still carry risks, which your provider will discuss with you."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "PRP Cell Messaging",
+          "detail": "Platelets release growth factors and signaling proteins. How this translates to results varies by condition and patient."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Is PRP or regenerative therapy painful?",
+        "reality": "Discomfort varies. Our doctors may apply topical numbing before treatment, and your provider will explain what to expect."
+      },
+      {
+        "myth": "Are PRP stem cells?",
+        "reality": "No. PRP is made from your own blood and is not a stem-cell product. It uses concentrated platelets and plasma to support your body's natural repair processes."
+      },
+      {
+        "myth": "How is regenerative medicine supervised?",
+        "reality": "Treatments are administered by licensed medical doctors after an evaluation. All treatments carry risks, which your provider will discuss with you, and results vary."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-dna",
+          "label": "PRP Option"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Doctor Administered"
+        },
+        {
+          "icon": "fa-bolt",
+          "label": "Quick Relief"
+        },
+        {
+          "icon": "fa-heart",
+          "label": "Long-Term Results"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "How It Works",
+          "without": "Numbs pain temporarily",
+          "with": "Evaluated by a clinician"
+        },
+        {
+          "metric": "Treatment Type",
+          "without": "Synthetic pain drugs / surgery",
+          "with": "PRP from your own blood"
+        },
+        {
+          "metric": "Recovery Time",
+          "without": "Weeks of downtime / surgery",
+          "with": "Often minimal downtime; varies"
+        },
+        {
+          "metric": "Risks & Side Effects",
+          "without": "Depends on the treatment",
+          "with": "Reviewed with your provider"
+        },
+        {
+          "metric": "Follow-up",
+          "without": "Little follow-up",
+          "with": "Provider follow-up"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Joint Support Plan",
+          "tag": "Most Popular",
+          "compounds": "PRP + PRP Protocol",
+          "description": "PRP-based joint plan, when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Sexual Wellness PRP Package",
+          "tag": "Sexual Wellness",
+          "compounds": "P-Shot + Doctor Review",
+          "description": "Targeted PRP intimacy treatment to bring back sensation, drive, and confidence."
+        },
+        {
+          "name": "Hair PRP Plan",
+          "tag": "Thicker Scalp",
+          "compounds": "PRP + Scalp PRP Therapy",
+          "description": "PRP scalp treatment for hair thinning, used off-label. Results vary."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's consultation for regenerative medicine?",
+        "answer": "Yes. All PRP, PRP, and intimacy treatments require a medical consultation. You will talk with our licensed medical doctor who evaluates your joint, hair, or intimacy health before creating your custom plan."
+      },
+      {
+        "question": "What does the doctor-guided regenerative program include?",
+        "answer": "Your program includes a full medical consultation with a board-certified doctor, your customized in-office PRP or PRP treatment, topical numbing for comfort, and follow-up progress check-ins."
+      },
+      {
+        "question": "Are PRP injections painful?",
+        "answer": "Discomfort varies. We use topical numbing before procedures, and your provider will explain what to expect. Many patients return to normal activities the same day, but recovery varies."
+      },
+      {
+        "question": "How many sessions do I need to see results?",
+        "answer": "Results and the number of sessions vary by person and by treatment area. Your provider will recommend a schedule after your evaluation. Results vary and are not guaranteed."
+      },
+      {
+        "question": "How does PRP differ from stem cell treatments?",
+        "answer": "PRP (platelet-rich plasma) is prepared from your own blood and is not a stem-cell or exosome product. Stem-cell, MSC, and exosome therapies are not currently offered as routine services at OVI."
+      },
+      {
+        "question": "How do I get started with regenerative medicine?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will review your goals and start your personalized recovery plan."
+      }
+    ],
+    "localArea": {
+      "headline": "PRP and Regenerative Medicine in St. Petersburg, FL",
+      "body": "<p>OVI Wellness offers regenerative medicine services, including PRP (platelet-rich plasma) made from your own blood, at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County, after an evaluation with a licensed provider. Stem-cell and exosome therapies are not offered as routine services. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  },
+  {
+    "id": "sexual-wellness",
+    "type": "additional",
+    "tabLabel": "Sexual Wellness",
+    "href": "sexual-wellness",
+    "title": "Confidential Sexual Health Evaluation and Treatment Options",
+    "lead": "Feel confident, strong, and deeply connected again with doctor-guided intimacy care.",
+    "description": "Age, stress and health conditions can affect sexual desire and function. A licensed provider evaluates your history and labs and discusses PRP (P-Shot), hormone therapy and other options when clinically appropriate. Results vary.",
+    "icon": "fa-heart",
+    "delay": "-4s",
+    "features": [
+      "Evaluation for low desire & stamina",
+      "P-Shot for men & Bio-Identical HRT for women",
+      "Doctor-prescribed & discreet",
+      "Supervised by licensed clinicians"
+    ],
+    "image": "assets/images/photos/team-group.jpg",
+    "ctaText": "Book Your Doctor Consultation",
+    "pageTitle": "P-Shot, PT-141 & Sexual Wellness in St. Petersburg | OVI Wellness",
+    "pageDescription": "Private, doctor-led sexual wellness care in St. Petersburg, FL: P-Shot (PRP), PT-141 and hormone balancing after a medical evaluation.",
+    "heroHeadline": "Sexual Wellness<br><span class=\"text-primary\">Under Physician Care</span>",
+    "heroTitle": "Sexual Wellness Treatments in St. Petersburg, FL",
+    "heroSubheadline": "Prescription Sexual Wellness & Intimacy protocols, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+    "heroCTA": "Book Your Doctor Call Today",
+    "quiz": {
+      "badge": "Quick 1-Minute Assessment",
+      "headline": "Find Your Best Intimacy Plan",
+      "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+      "step1": {
+        "question": "What is your main goal right now?",
+        "sub": "Pick what you want to improve first.",
+        "options": [
+          {
+            "value": "men",
+            "icon": "fa-mars",
+            "title": "Men's Performance & Drive",
+            "desc": "Want stronger erections, stamina, and youthful energy."
+          },
+          {
+            "value": "women",
+            "icon": "fa-venus",
+            "title": "Women's Sensation & Mood",
+            "desc": "Want higher desire, better lubrication, and arousal."
+          },
+          {
+            "value": "balance",
+            "icon": "fa-scale-balanced",
+            "title": "Total Couples Balance",
+            "desc": "Hormone and drive optimization for both partners."
+          }
+        ]
+      },
+      "step2": {
+        "question": "How long have you noticed lower drive or performance?",
+        "sub": "Helps our doctor choose your starting plan.",
+        "options": [
+          {
+            "value": "months",
+            "icon": "fa-calendar",
+            "title": "A Few Months",
+            "desc": "Recent decline due to stress or age."
+          },
+          {
+            "value": "years",
+            "icon": "fa-calendar-alt",
+            "title": "A Few Years",
+            "desc": "Long-term low drive or intimacy frustration."
+          }
+        ]
+      },
+      "step3": {
+        "question": "Have you tried intimacy treatments before?",
+        "sub": "Helps our doctor guide your care.",
+        "options": [
+          {
+            "value": "no",
+            "icon": "fa-times",
+            "title": "First Time",
+            "desc": "I have never tried clinical intimacy care before."
+          },
+          {
+            "value": "yes",
+            "icon": "fa-check",
+            "title": "Yes, I Have",
+            "desc": "I have tried pills or supplements without long success."
+          }
+        ]
+      },
+      "protocols": {
+        "men": {
+          "tag": "Recommended Men's Plan",
+          "name": "Male Sexual Wellness Plan (P-Shot + TRT)",
+          "peptides": "Prescription P-Shot + Hormone Support",
+          "icon": "fa-mars",
+          "desc": "Combines PRP with hormone therapy, if clinically appropriate, for men with sexual wellness concerns. Results vary.",
+          "goalModifiers": {
+            "no": "First-time plan starting with a comfortable doctor evaluation and blood panel.",
+            "yes": "Advanced protocol designed to bypass weak OTC pills and deliver real clinical results."
+          },
+          "social": "Over 80 local male patients achieved outstanding results with this plan."
+        },
+        "women": {
+          "tag": "Recommended Women's Plan",
+          "name": "The Female Intimacy Reset (Bio-Identical HRT)",
+          "peptides": "Prescription Bio-Identical HRT + PT-141",
+          "icon": "fa-venus",
+          "desc": "Hormone-based options your provider may discuss for women with sexual wellness concerns. Results vary.",
+          "goalModifiers": {
+            "no": "Gentle starting plan supervised by compassionate medical doctors.",
+            "yes": "Additional options may be discussed by your provider."
+          },
+          "social": "Results vary by patient."
+        },
+        "balance": {
+          "tag": "Couples Reset Plan",
+          "name": "Total Passion & Hormonal Synergy Stack",
+          "peptides": "Prescription PT-141 / Kisspeptin + Hormone Panels",
+          "icon": "fa-heart",
+          "desc": "A comprehensive evaluation, which may include peptide and hormone options, when clinically appropriate.",
+          "goalModifiers": {
+            "no": "Full baseline health check to align both partner's energy and passion levels.",
+            "yes": "High-potency therapy built to revive deep intimacy and stamina."
+          },
+          "social": "Over 65 couples have renewed their spark with this doctor-guided plan."
+        }
+      },
+      "timelineMap": {
+        "months": "4–6 weeks (Shorter Plan)",
+        "years": "8–12 weeks (Full Reset Plan)"
+      }
+    },
+    "eligibility": {
+      "badge": "Who Is This For?",
+      "headline": "Are You a Candidate for Intimacy Care?",
+      "intro": "Sexual wellness treatments are prescription plans. A licensed provider evaluates your health in a private, respectful clinic setting and decides whether treatment is appropriate.",
+      "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+      "ctaText": "Call Us Now to Check Candidacy",
+      "items": [
+        {
+          "label": "Low Drive & Desire",
+          "detail": "Men and women feeling a decline in natural intimacy, passion, or energy."
+        },
+        {
+          "label": "Erectile & Stamina Issues",
+          "detail": "Men struggling with blood flow, maintaining firmness, or performance anxiety."
+        },
+        {
+          "label": "Dryness & Low Sensation",
+          "detail": "Women experiencing low arousal, discomfort, or reduced intimacy sensitivity."
+        },
+        {
+          "label": "Failed Blue Pills / OTC",
+          "detail": "Anyone tired of over-the-counter supplements or pills that cause bad side effects."
+        },
+        {
+          "label": "Ready for Private MD Care",
+          "detail": "Looking for discreet, doctor-administered treatments in a private office."
+        }
+      ]
+    },
+    "protocols": {
+      "badge": "Prescription Options",
+      "sectionHeadline": "Simple Doctor-Guided Treatments",
+      "sectionSubheadline": "Doctor-prescribed intimacy options tailored to your body in a private medical clinic.",
+      "items": [
+        {
+          "icon": "fa-mars",
+          "name": "P-Shot (Priapus Shot)",
+          "tag": "For Men",
+          "description": "PRP treatment for men with sexual wellness concerns. Results vary. Individual outcomes depend on clinical factors and are not guaranteed."
+        },
+        {
+          "icon": "fa-venus",
+          "name": "PT-141 Women's Wellness",
+          "tag": "For Women",
+          "description": "Doctor-guided peptide therapy (PT-141) for women with low sexual desire, when clinically appropriate."
+        },
+        {
+          "icon": "fa-syringe",
+          "name": "Doctor TRT for Men",
+          "tag": "Hormone Therapy",
+          "description": "Physician-guided testosterone therapy for men with low testosterone confirmed by symptoms and labs."
+        },
+        {
+          "icon": "fa-heart",
+          "name": "Bio-Identical HRT for Women",
+          "tag": "Hormone Reset",
+          "description": "Bio-identical estrogen and progesterone therapy for women with symptoms such as mood changes or night sweats, when clinically appropriate."
+        },
+        {
+          "icon": "fa-brain",
+          "name": "PT-141 Desire Therapy",
+          "tag": "Brain Signal",
+          "description": "PT-141 is FDA-approved for hypoactive sexual desire disorder in premenopausal women. Other uses are off-label and provided only when clinically appropriate under medical supervision."
+        },
+        {
+          "icon": "fa-vial",
+          "name": "Doctor Blood Check",
+          "tag": "Baseline Labs",
+          "description": "Simple lab work to check your hormone markers and help your provider decide whether treatment is appropriate."
+        }
+      ],
+      "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+    },
+    "science": {
+      "badge": "How It Works",
+      "headline": "A Medical Approach<br><span class=\"text-primary\">to Sexual Wellness</span>",
+      "body": "Sexual wellness is influenced by hormonal, vascular and psychological factors. A licensed provider evaluates your history and labs and discusses options such as PRP, hormone therapy or peptides when clinically appropriate. All treatments carry risks, and results vary.",
+      "bullets": [
+        "Prescribed & administered by licensed medical doctors",
+        "Bio-identical options when clinically appropriate",
+        "Private, respectful, and discreet medical care"
+      ],
+      "stats": [
+        {
+          "value": "Discreet",
+          "label": "Private 1-on-1 doctor care"
+        },
+        {
+          "value": "Monitored",
+          "label": "Licensed clinician oversight & lab monitoring"
+        },
+        {
+          "value": "PRP",
+          "label": "Uses platelets from your own blood"
+        },
+        {
+          "icon": "fa-user-md",
+          "label": "Licensed Provider Oversight"
+        }
+      ],
+      "cards": [
+        {
+          "icon": "fa-microscope",
+          "title": "PRP From Your Own Blood",
+          "detail": "The P-Shot uses platelet-rich plasma prepared from your own blood. It is used off-label for sexual wellness, evidence is limited, and results vary."
+        },
+        {
+          "icon": "fa-bullseye",
+          "title": "Brain Desire Signaling",
+          "detail": "Peptides like PT-141 act on receptors in the brain involved in sexual desire. Your provider will review benefits and risks with you before recommending any treatment."
+        }
+      ]
+    },
+    "myths": [
+      {
+        "myth": "Are intimacy injections painful?",
+        "reality": "Discomfort varies. Prescription topical numbing may be used before a procedure, and your provider will explain what to expect."
+      },
+      {
+        "myth": "Do intimacy treatments only work for men?",
+        "reality": "No. Women can also experience hormonal and tissue changes. Your provider may discuss bio-identical hormone therapy or peptide therapy when clinically appropriate. Results vary."
+      },
+      {
+        "myth": "How is sexual wellness care supervised?",
+        "reality": "Treatments are prescribed by licensed medical professionals after an evaluation, and off-label use is provided only when clinically appropriate. All treatments carry risks, which your provider will discuss with you. Compounded medications are not FDA-approved, and the FDA does not review them for safety, effectiveness, or quality."
+      }
+    ],
+    "comparison": {
+      "headline": "Doctor-Guided Care vs. Doing It Alone",
+      "subheadline": "See how doctor supervision differs from doing it alone.",
+      "ctaText": "Call Our Clinic Today",
+      "mobileStats": [
+        {
+          "icon": "fa-user-md",
+          "label": "Doctor Guided"
+        },
+        {
+          "icon": "fa-heart",
+          "label": "High Drive"
+        },
+        {
+          "icon": "fa-shield-alt",
+          "label": "Medically Supervised"
+        },
+        {
+          "icon": "fa-clock",
+          "label": "Lasting Results"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "How It Works",
+          "without": "Temporary pill mask",
+          "with": "Evaluates hormonal and tissue factors"
+        },
+        {
+          "metric": "Side Effect Risk",
+          "without": "Headaches & blood pressure spikes",
+          "with": "Risks and alternatives discussed with your provider"
+        },
+        {
+          "metric": "Sensory Feeling",
+          "without": "Unchanged or numb",
+          "with": "Discussed with your provider; results vary"
+        },
+        {
+          "metric": "Medical Oversight",
+          "without": "Gas station pills / web orders",
+          "with": "Licensed MD consultation & labs"
+        },
+        {
+          "metric": "Long-Term Outcome",
+          "without": "Wears off in hours",
+          "with": "Ongoing follow-up; results vary"
+        }
+      ],
+      "stacks": [
+        {
+          "name": "Men’s Sexual Wellness Plan",
+          "tag": "Most Popular",
+          "compounds": "P-Shot + Doctor TRT Protocol",
+          "description": "Our top male protocol combining the P-Shot for blood flow with TRT for stamina and energy."
+        },
+        {
+          "name": "Women's Vitality & Sensation Stack",
+          "tag": "For Women",
+          "compounds": "Bio-Identical HRT + PT-141",
+          "description": "Female sexual wellness plan, which may include hormone therapy or peptides, when clinically appropriate. Results vary."
+        },
+        {
+          "name": "Couples Sexual Wellness Plan",
+          "tag": "Desire Reset",
+          "compounds": "PT-141 + Hormone Check",
+          "description": "Central brain desire peptide therapy designed to ignite spontaneous passion and stamina."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do I need a doctor's consultation for sexual wellness treatments?",
+        "answer": "Yes. All P-Shot, PT-141, and hormone treatments require a medical consultation. You will speak privately with our licensed medical doctor, who reviews your health before prescribing a custom plan if treatment is appropriate."
+      },
+      {
+        "question": "What does the doctor-guided intimacy program include?",
+        "answer": "Your program includes a private 1-on-1 consultation with a board-certified doctor, baseline bloodwork, your customized in-office treatment with prescription numbing, and ongoing follow-up check-ins."
+      },
+      {
+        "question": "Are P-Shot treatments painful?",
+        "answer": "Discomfort varies. We apply prescription numbing cream before treatment, and your provider will explain what to expect. Many patients return to normal activities the same day, but recovery varies."
+      },
+      {
+        "question": "When might I notice any changes from sexual wellness treatment?",
+        "answer": "Timelines vary by person and by treatment, and some people notice no change. Your provider will review your progress and adjust the plan. Results vary and are not guaranteed."
+      },
+      {
+        "question": "Are these treatments private and confidential?",
+        "answer": "Yes. Your privacy is a priority. All consultations and treatments take place in private rooms in our discreet St. Petersburg clinic."
+      },
+      {
+        "question": "How do I get started with sexual wellness care?",
+        "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our doctor will answer all your questions in complete confidence and start your plan."
+      }
+    ],
+    "localArea": {
+      "headline": "Sexual Wellness in St. Petersburg, FL",
+      "body": "<p>OVI Wellness provides physician-led sexual wellness care for men and women at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County. Every plan starts with a consultation with a licensed provider, and treatment is considered only when it is clinically appropriate. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+    }
+  }
+]

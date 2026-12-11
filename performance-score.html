@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Energy Drain Quiz | OVI Wellness</title>
+    <!-- Unlisted page: not in the navigation or sitemap, and search engines are told not to index it. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <link rel="icon" href="assets/images/icons/icon.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--
+        Deliberately standalone: no site navigation, no links to treatment pages, no Tag Manager,
+        no call tracking and no ad pixels. Quiz answers are health data and stay in memory only.
+    -->
+    <style>
+        :root { --gold: #e6c381; --dark: #051411; --panel: #0e2723; --cream: #f5eee3; --muted: #b9c6c2; }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: var(--dark); color: #fff; line-height: 1.55; }
+        .review { background: var(--gold); color: var(--dark); text-align: center; font-size: .8rem; font-weight: 600; padding: 6px 12px; }
+        header { text-align: center; padding: 24px 16px 8px; }
+        header img { height: 54px; width: auto; }
+        .page-title { text-align: center; color: var(--gold); font-size: 1.6rem; font-weight: 700; line-height: 1.3; margin: 0 0 18px; }
+        main { max-width: 640px; margin: 0 auto; padding: 16px 16px 48px; }
+        .card { background: var(--panel); border: 1px solid rgba(230,195,129,.25); border-radius: 18px; padding: 28px 22px; }
+        h1 { font-size: 1.5rem; margin: 0 0 12px; line-height: 1.35; }
+        h2 { font-size: 1.2rem; margin: 0 0 16px; line-height: 1.4; outline: none; }
+        p { margin: 0 0 14px; }
+        .muted { color: var(--muted); font-size: .9rem; }
+        .progress { height: 6px; background: rgba(255,255,255,.12); border-radius: 3px; margin-bottom: 8px; overflow: hidden; }
+        .progress span { display: block; height: 100%; background: var(--gold); transition: width .25s; }
+        .opts { display: grid; gap: 10px; }
+        button, .btn { font: inherit; cursor: pointer; border-radius: 999px; }
+        .opt { text-align: left; background: transparent; color: #fff; border: 1px solid rgba(230,195,129,.45); border-radius: 12px; padding: 14px 16px; }
+        .opt:hover, .opt:focus-visible, .opt.on { background: var(--gold); color: var(--dark); }
+        .btn { display: inline-block; background: var(--gold); color: var(--dark); border: 0; padding: 14px 28px; font-weight: 700; text-decoration: none; text-align: center; }
+        .btn.full { display: block; width: 100%; }
+        .link { background: none; border: 0; color: var(--muted); text-decoration: underline; padding: 8px 0; margin-top: 14px; }
+        .score { font-size: 3.2rem; font-weight: 700; color: var(--gold); line-height: 1; }
+        .band { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin: 6px 0 16px; }
+        .rec { background: var(--cream); color: var(--dark); border-radius: 12px; padding: 16px; margin: 0 0 16px; }
+        .rec strong { display: block; margin-bottom: 4px; }
+        .rec p:last-child { margin: 0; }
+        .holder { border: 2px dashed rgba(230,195,129,.55); border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 16px; }
+        iframe { width: 100%; min-height: 640px; border: 0; background: #fff; border-radius: 12px; }
+        details { margin-top: 20px; font-size: .8rem; color: var(--muted); }
+        code { word-break: break-all; }
+        footer { max-width: 640px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: .78rem; text-align: center; }
+        footer a { color: var(--muted); }
+    </style>
+</head>
+<body>
+    <div class="review" id="review-banner">Draft for client review. This page is unlisted and does not collect any information yet.</div>
+    <header><img src="assets/images/icons/logo.svg" alt="OVI Wellness"></header>
+    <main>
+        <p class="page-title">The Energy Drain Quiz</p>
+        <div class="card" id="app"><noscript>Please turn on JavaScript to take the assessment.</noscript></div></main>
+    <footer>
+        <p>This assessment is for educational purposes only and is not a diagnosis. Treatment is only recommended after evaluation by a licensed provider. Results vary.</p>
+        <p>Optimal Vitality Institute, LLC d/b/a OVI Wellness &middot; <a href="legal#privacy" target="_blank" rel="noopener">Privacy</a> &middot; <a href="legal#hipaa" target="_blank" rel="noopener">HIPAA Notice</a></p>
+    </footer>
+
+<script>
+(function () {
+  "use strict";
+
+  // Paste the OVI Jotform HIPAA form address here to switch the contact step on, e.g.
+  // "https://hipaa.jotform.com/000000000000000". While empty, a placeholder is shown.
+  var JOTFORM_URL = "";
+  var BOOKING_URL = "https://www.optimantra.com/optimus/patient/patientaccess/prospects?pid=a2poUjdvMUpIY0I1S3ZSY2ZUaFRjZz09";
+
+  var FREQ = ["Never", "Sometimes", "Often", "Almost always"];
+  function scored(id, text, when) { return { id: id, text: text, opts: FREQ, base: 0, when: when }; }
+  var male = function (a) { return a.q2 === 1; };
+  var female = function (a) { return a.q2 === 2; };
+
+  var QUESTIONS = [
+    { id: "q1", text: "Are you 18 or older?", opts: ["Yes", "No"] },
+    { id: "q2", text: "What's your biological sex?", opts: ["Male", "Female"] },
+    { id: "q3", text: "What's your age range?", opts: ["18–29", "30–39", "40–49", "50–59", "60+"] },
+    { id: "q4", text: "Which best describes you?", opts: ["Regular cycles", "Irregular cycles", "Perimenopause", "Postmenopause", "Not sure"], when: female },
+    scored("q5", "How often do you feel tired even after a full night's sleep?"),
+    scored("q6", "How often do you crash in the afternoon or rely on caffeine to get through the day?"),
+    scored("q7", "How often do you have trouble falling or staying asleep?"),
+    scored("q8", "How often do you notice brain fog, poor focus or forgetfulness?"),
+    scored("q9", "How often do you feel irritable, flat or low without a clear reason?"),
+    scored("q10", "How often do you notice lower sex drive or sexual performance?"),
+    scored("q11", "How often do you feel your weight or body fat won't move, even with diet and exercise?"),
+    scored("q12", "How often do you recover slowly from workouts, or feel aches and joint pain?"),
+    scored("q13", "How often do you deal with bloating, gas or irregular digestion?"),
+    scored("q14", "How often do you notice lower motivation, drive or strength than you used to have?", male),
+    scored("q14", "How often do you get hot flashes, night sweats or mood swings around your cycle?", female),
+    { id: "q15", text: "Have you lived or worked anywhere with water damage or visible mold?", opts: ["Yes", "No", "Not sure"] },
+    { id: "q16", text: "How would you rate your stress?", opts: ["Low", "Moderate", "High", "Very high"] },
+    { id: "q17", text: "What's your #1 goal?", opts: ["More energy and drive", "Lose weight and improve body composition", "Better recovery and performance", "Fix my gut and brain fog", "Sexual wellness", "Healthy aging and longevity"] },
+    { id: "q18", text: "When did you last get hormone bloodwork?", opts: ["Never", "More than 2 years ago", "In the last 1–2 years", "In the last year"] },
+    { id: "q19", text: "How soon do you want to start?", opts: ["Right away", "In the next 1–3 months", "Just researching"] },
+    { id: "q20", text: "Are you open to a doctor-led program with membership pricing?", opts: ["Yes", "Maybe, depending on cost", "Not right now"] }
+  ];
+
+  var BANDS = [
+    { max: 8, code: "optimized", name: "Optimized", msg: "You're in good shape. A baseline hormone panel shows where you stand so you can stay ahead as you age." },
+    { max: 17, code: "room", name: "Room to optimize", msg: "Your answers show early signs that are worth checking. Bloodwork is the fastest way to find out what's going on." },
+    { max: 30, code: "out", name: "Out of balance", msg: "Many of your symptoms are often linked to hormone, metabolic or gut issues. We recommend a consultation with a doctor and lab testing." }
+  ];
+
+  var ROUTES = [
+    { code: "hormone", text: "$99 Comprehensive Quest Hormone panel, then a hormone optimization consultation." },
+    { code: "weight", text: "Medical weight loss consultation (metabolic program)." },
+    { code: "recovery", text: "Peptide and regenerative care consultation." },
+    { code: "gut", text: "Specialty labs consultation: Full Functional panel ($499) and GI Gut Map ($699)." },
+    { code: "sexual", text: "$99 Comprehensive Quest Hormone panel, then a sexual wellness consultation." },
+    { code: "aging", text: "Consultation with TruAge epigenetic age testing ($799)." }
+  ];
+
+  var app = document.getElementById("app");
+  var answers = {};   // memory only: never written to storage, cookies or the page address
+  var step = 0;
+
+  function visible() { return QUESTIONS.filter(function (q) { return !q.when || q.when(answers); }); }
+
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === "onclick") node.addEventListener("click", attrs[k]);
+      else if (k === "text") node.textContent = attrs[k];
+      else node.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c) node.appendChild(c); });
+    return node;
+  }
+
+  function show(children) {
+    app.replaceChildren.apply(app, children.filter(Boolean));
+    var h = app.querySelector("h1, h2");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    window.scrollTo(0, 0);
+  }
+
+  function intro() {
+    answers = {};
+    step = 0;
+    show([
+      el("h1", { text: "What's draining your energy?" }),
+      el("p", { text: "20 quick questions, about 2 minutes. See what could be slowing you down and get a doctor-designed next step." }),
+      el("button", { class: "btn full", type: "button", text: "Start the quiz", onclick: function () { question(); } })
+    ]);
+  }
+
+  function underage() {
+    answers = {};
+    show([
+      el("h2", { text: "Thanks for your interest" }),
+      el("p", { text: "This assessment is only for adults 18 and older. Nothing you entered has been saved. Please talk with a parent or guardian and your doctor about any health concerns." })
+    ]);
+  }
+
+  function question() {
+    var list = visible();
+    var q = list[step];
+    var bar = el("div", { class: "progress" }, [el("span", {})]);
+    bar.firstChild.style.width = Math.round((step / list.length) * 100) + "%";
+    var opts = el("div", { class: "opts" }, q.opts.map(function (label, i) {
+      var value = i + (q.base === 0 ? 0 : 1);
+      return el("button", {
+        type: "button",
+        class: "opt" + (answers[q.id] === value ? " on" : ""),
+        text: label,
+        onclick: function () {
+          // A change of sex changes which questions apply, so drop the answers that depend on it.
+          if (q.id === "q2" && answers.q2 !== value) { delete answers.q4; delete answers.q14; }
+          answers[q.id] = value;
+          if (q.id === "q1" && value === 2) return underage();
+          step++;
+          if (step >= visible().length) handoff(); else question();
+        }
+      });
+    }));
+    show([
+      bar,
+      el("p", { class: "muted", text: "Question " + (step + 1) + " of " + list.length }),
+      el("h2", { text: q.text }),
+      opts,
+      el("button", { type: "button", class: "link", text: "Back", onclick: function () { if (step === 0) return intro(); step--; question(); } })
+    ]);
+  }
+
+  function result() {
+    var score = 0;
+    for (var i = 5; i <= 14; i++) score += answers["q" + i] || 0;
+    var band = BANDS.filter(function (b) { return score <= b.max; })[0];
+    var route = ROUTES[answers.q17 - 1];
+    var flags = [];
+    if (answers.q15 === 1) flags.push("mold");
+    if (answers.q18 === 1 || answers.q18 === 2) flags.push("no_bloodwork");
+    if (answers.q2 === 2 && (answers.q4 === 3 || answers.q4 === 4)) flags.push("menopause");
+    // Hot is checked first, then Cold; everyone else is Warm.
+    var tier = "warm";
+    if (score >= 18 && answers.q3 >= 2 && answers.q19 === 1 && answers.q20 === 1) tier = "hot";
+    else if (answers.q19 === 3 || answers.q20 === 3) tier = "cold";
+    return { score: score, band: band, route: route, flags: flags, tier: tier };
+  }
+
+  // The values Jotform receives: codes only, no question or answer text.
+  function formParams(r) {
+    var p = new URLSearchParams();
+    for (var i = 2; i <= 20; i++) if (answers["q" + i] !== undefined) p.set("q" + i, answers["q" + i]);
+    p.set("score", r.score);
+    p.set("band", r.band.code);
+    p.set("route", r.route.code);
+    p.set("flags", r.flags.join(","));
+    p.set("tier", r.tier);
+    var utm = new URLSearchParams(window.location.search);
+    ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) { if (utm.get(k)) p.set(k, utm.get(k)); });
+    return p;
+  }
+
+  function handoff() {
+    var r = result();
+    var children = [
+      el("h2", { text: "Your Energy Drain Score is ready. Where should we send your results and next steps?" })
+    ];
+    if (JOTFORM_URL) {
+      var origin = new URL(JOTFORM_URL).origin;
+      var frame = el("iframe", { title: "Where to send your results", referrerpolicy: "no-referrer", src: JOTFORM_URL + "?" + formParams(r).toString() });
+      children.push(frame);
+      window.addEventListener("message", function onSubmit(e) {
+        if (e.origin !== origin || !e.data || e.data.action !== "submission-completed") return;
+        window.removeEventListener("message", onSubmit);
+        results(r);
+      });
+    } else {
+      children.push(
+        el("div", { class: "holder" }, [
+          el("p", { text: "OVI's secure (HIPAA) contact form goes here." }),
+          el("p", { class: "muted", text: "It will ask for first name, email, mobile number and consent to receive texts." })
+        ]),
+        el("button", { type: "button", class: "btn full", text: "Preview the results page", onclick: function () { results(r); } }),
+        el("details", {}, [
+          el("summary", { text: "For reviewers: what the form would receive" }),
+          el("p", {}, [el("code", { text: formParams(r).toString() })])
+        ])
+      );
+    }
+    show(children);
+  }
+
+  function results(r) {
+    var recs = [el("div", { class: "rec" }, [el("strong", { text: "Your recommended next step" }), el("p", { text: r.route.text })])];
+    var extras = [];
+    if (r.flags.indexOf("mold") > -1) extras.push("Because you noted possible mold exposure, ask about the MycoToxin urine panel ($399).");
+    if (r.flags.indexOf("menopause") > -1) extras.push("Ask about a hormone consultation for women.");
+    if (r.flags.indexOf("no_bloodwork") > -1) extras.push("You haven't had recent bloodwork. The $99 Comprehensive Quest Hormone panel is a good place to start.");
+    if (extras.length) recs.push(el("div", { class: "rec" }, extras.map(function (t) { return el("p", { text: t }); })));
+
+    show([
+      el("p", { class: "muted", text: "Your Energy Drain Score (higher means more frequent symptoms)" }),
+      el("div", { class: "score", text: r.score + " / 30" }),
+      el("div", { class: "band", text: r.band.name }),
+      el("h2", { text: r.band.msg })
+    ].concat(recs, [
+      el("a", { class: "btn full", href: BOOKING_URL, target: "_blank", rel: "noopener noreferrer", text: "Book your consultation" }),
+      el("p", { class: "muted", text: "CareCredit financing is available." }),
+      el("button", { type: "button", class: "link", text: "Start over", onclick: intro })
+    ]));
+  }
+
+  if (JOTFORM_URL) document.getElementById("review-banner").remove();
+  intro();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biological Age Estimator | OVI Wellness</title>
+    <!-- Unlisted page: not in the navigation or sitemap, and search engines are told not to index it. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <link rel="icon" href="assets/images/icons/icon.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!--
+        Deliberately standalone: no site navigation, no links to treatment pages, no Tag Manager,
+        no call tracking and no ad pixels. Answers are health data and stay in memory only.
+    -->
+    <style>
+        :root { --gold: #e6c381; --dark: #051411; --panel: #0e2723; --cream: #f5eee3; --muted: #b9c6c2; }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Poppins, system-ui, sans-serif; background: var(--dark); color: #fff; line-height: 1.55; }
+        .review { background: var(--gold); color: var(--dark); text-align: center; font-size: .8rem; font-weight: 600; padding: 6px 12px; }
+        header { text-align: center; padding: 24px 16px 8px; }
+        header img { height: 54px; width: auto; }
+        .page-title { text-align: center; color: var(--gold); font-size: 1.6rem; font-weight: 700; line-height: 1.3; margin: 0 0 18px; }
+        main { max-width: 640px; margin: 0 auto; padding: 16px 16px 48px; }
+        .card { background: var(--panel); border: 1px solid rgba(230,195,129,.25); border-radius: 18px; padding: 28px 22px; }
+        h1 { font-size: 1.5rem; margin: 0 0 12px; line-height: 1.35; }
+        h2 { font-size: 1.2rem; margin: 0 0 16px; line-height: 1.4; outline: none; }
+        h3 { font-size: 1rem; margin: 20px 0 10px; }
+        p { margin: 0 0 14px; }
+        .muted { color: var(--muted); font-size: .9rem; }
+        .error { color: #ffb4a8; font-size: .9rem; min-height: 1.4em; margin: 8px 0; }
+        .progress { height: 6px; background: rgba(255,255,255,.12); border-radius: 3px; margin-bottom: 8px; overflow: hidden; }
+        .progress span { display: block; height: 100%; background: var(--gold); transition: width .25s; }
+        .opts { display: grid; gap: 10px; }
+        button, .btn, input[type=number] { font: inherit; }
+        button, .btn { cursor: pointer; border-radius: 999px; }
+        .opt { text-align: left; background: transparent; color: #fff; border: 1px solid rgba(230,195,129,.45); border-radius: 12px; padding: 14px 16px; }
+        .opt:hover, .opt:focus-visible, .opt.on { background: var(--gold); color: var(--dark); }
+        .fields { display: flex; gap: 12px; }
+        .fields label { flex: 1; font-size: .85rem; color: var(--muted); }
+        input[type=number] { width: 100%; margin-top: 4px; padding: 14px; border-radius: 12px; border: 1px solid rgba(230,195,129,.45); background: #fff; color: var(--dark); }
+        .btn { display: inline-block; background: var(--gold); color: var(--dark); border: 0; padding: 14px 28px; font-weight: 700; text-decoration: none; text-align: center; }
+        .btn.full { display: block; width: 100%; margin-bottom: 10px; }
+        .btn.ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+        .link { background: none; border: 0; color: var(--muted); text-decoration: underline; padding: 8px 0; margin-top: 14px; }
+        .ages { display: flex; gap: 12px; margin-bottom: 16px; text-align: center; }
+        .ages div { flex: 1; border: 1px solid rgba(230,195,129,.35); border-radius: 12px; padding: 14px 8px; }
+        .ages b { display: block; font-size: 3rem; line-height: 1.1; color: var(--gold); }
+        .ages div:first-child b { color: #fff; }
+        .band { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 8px; color: var(--gold); }
+        .rec { background: var(--cream); color: var(--dark); border-radius: 12px; padding: 14px 16px; margin: 0 0 10px; }
+        .rec strong { display: block; }
+        .rec p { margin: 4px 0 0; font-size: .92rem; }
+        .share { border-top: 1px solid rgba(230,195,129,.25); margin-top: 18px; padding-top: 16px; }
+        .holder { border: 2px dashed rgba(230,195,129,.55); border-radius: 12px; padding: 20px; text-align: center; margin-bottom: 16px; }
+        iframe { width: 100%; min-height: 640px; border: 0; background: #fff; border-radius: 12px; }
+        details { margin-top: 20px; font-size: .8rem; color: var(--muted); }
+        code { word-break: break-all; }
+        footer { max-width: 640px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: .78rem; text-align: center; }
+        footer a { color: var(--muted); }
+    </style>
+</head>
+<body>
+    <div class="review" id="review-banner">Draft for client review. This page is unlisted and does not collect any information yet.</div>
+    <header><img id="logo" src="assets/images/icons/logo.svg" alt="OVI Wellness"></header>
+    <main>
+        <p class="page-title">OVI Biological Age Estimator</p>
+        <div class="card" id="app"><noscript>Please turn on JavaScript to use the estimator.</noscript></div></main>
+    <footer>
+        <p>This estimate is for educational purposes only. It is not a medical test or diagnosis. Your actual biological age can only be measured with laboratory testing reviewed by a licensed provider.</p>
+        <p>Optimal Vitality Institute, LLC d/b/a OVI Wellness &middot; <a href="legal#privacy" target="_blank" rel="noopener">Privacy</a> &middot; <a href="legal#hipaa" target="_blank" rel="noopener">HIPAA Notice</a></p>
+    </footer>
+
+<script>
+(function () {
+  "use strict";
+
+  // Paste the OVI Jotform HIPAA form address here to switch the contact step on.
+  // While empty, a placeholder is shown.
+  var JOTFORM_URL = "";
+  var BOOKING_URL = "https://www.optimantra.com/optimus/patient/patientaccess/prospects?pid=a2poUjdvMUpIY0I1S3ZSY2ZUaFRjZz09";
+
+  // Scored questions: [label, years]. B8 (waist) is a number scored against height.
+  var B = {
+    b1: { text: "Do you smoke, vape or use nicotine?", opts: [["Never", -1], ["Quit 5+ years ago", 0], ["Quit under 5 years ago", 1], ["Occasionally", 2], ["Daily", 5]], name: "Nicotine", tip: "Quitting is one of the most worthwhile changes for long-term health. A provider can talk through support options." },
+    b2: { text: "How many hours do you usually sleep?", opts: [["7–8", -1], ["6–7", 0], ["Under 6", 2], ["More than 9", 1]], name: "Sleep hours", tip: "Aim for a steady bedtime and wake time that allows 7 to 8 hours." },
+    b3: { text: "How often do you wake up feeling rested?", opts: [["Almost always", -1], ["Often", 0], ["Sometimes", 1], ["Rarely", 2]], name: "Waking rested", tip: "A dark, cool room and less screen time before bed may help. Ongoing poor sleep is worth discussing with a provider." },
+    b4: { text: "How many minutes of cardio do you get per week? (Brisk walking counts.)", opts: [["150 or more", -2], ["75–149", -1], ["Under 75", 1], ["None", 2]], name: "Cardio", tip: "Build toward 150 minutes a week. Short brisk walks add up." },
+    b5: { text: "How many strength training sessions do you do per week?", opts: [["2 or more", -2], ["1", -1], ["None", 1]], name: "Strength training", tip: "Two sessions a week that work the major muscle groups is a good target." },
+    b6: { text: "How many alcoholic drinks do you have per week?", opts: [["0–3", 0], ["4–7", 1], ["8–14", 2], ["15 or more", 4]], name: "Alcohol", tip: "Cutting back, with a few alcohol-free days each week, is a practical start." },
+    b7: { text: "How would you describe your diet?", opts: [["Mostly whole foods", -1], ["A mix", 0], ["Mostly processed or fast food", 2]], name: "Diet", tip: "Try swapping one processed meal a day for vegetables, protein and whole foods." },
+    b8: { name: "Waist-to-height ratio", tip: "Nutrition, activity and sleep all affect waist size. A provider can help you set a realistic goal." },
+    b9: { text: "How would you rate your stress?", opts: [["Low", -1], ["Moderate", 0], ["High", 1], ["Very high", 2]], name: "Stress", tip: "Regular movement, time outdoors and a daily wind-down can help you manage stress." },
+    b10: { text: "How often do you crash in the afternoon?", opts: [["Rarely", -1], ["Sometimes", 0], ["Often", 1], ["Almost always", 2]], name: "Afternoon energy", tip: "Check your sleep, lunch balance and hydration. Persistent fatigue has many causes and is worth checking." },
+    b11: { text: "What is your resting heart rate? (From a watch or fitness tracker.)", opts: [["Under 60", -1], ["60–72", 0], ["73–85", 1], ["Over 85", 2], ["I don't know", 0]], name: "Resting heart rate", tip: "Regular cardio often lowers resting heart rate. Ask a provider about a consistently high reading." },
+    b12: { text: "Do you have close friends or family you see weekly?", opts: [["Yes, several", -1], ["One or two", 0], ["I rarely see anyone", 1]], name: "Social connection", tip: "Plan one regular get-together, class or call each week." },
+    b13: { text: "How much time do you spend in the sun without protection?", opts: [["Rarely", -1], ["Some", 0], ["A lot", 1]], name: "Sun exposure", tip: "Use sunscreen, shade and clothing, especially at midday." }
+  };
+
+  var C = {
+    c1: { text: "What matters most to you?", opts: ["Live longer and healthier", "More energy", "Lose weight", "Perform and recover better", "Look younger"] },
+    c2: { text: "Have you ever had advanced longevity or hormone testing?", opts: ["Never", "Basic bloodwork only", "Yes, in the last year"] },
+    c3: { text: "How soon do you want to act on your results?", opts: ["Right away", "In the next 1–3 months", "Just curious"] }
+  };
+
+  var STEPS = ["ba_age", "ba_sex", "ba_height", "b1", "b2", "b3", "b4", "b5", "b6", "b7", "ba_waist", "b9", "b10", "b11", "b12", "b13", "c1", "c2", "c3"];
+  var TIE_ORDER = ["b10", "b3", "b8", "b9", "b5", "b4", "b6", "b2", "b7", "b11", "b1", "b12", "b13"];
+  var ROUTE_OF = { b2: "hormone", b3: "hormone", b9: "hormone", b10: "hormone", b7: "weight", b8: "weight", b4: "recovery", b5: "recovery", b11: "recovery" };
+  var OFFERS = {
+    hormone: { text: "$99 Comprehensive Quest Hormone panel", button: "Ask about the $99 hormone panel" },
+    weight: { text: "Medical weight loss consultation", button: "Book a medical weight loss consult" },
+    recovery: { text: "Peptide and regenerative care consultation", button: "Book a peptide and regenerative consult" },
+    longevity: { text: "Longevity consultation with TruAge testing", button: "" }
+  };
+  var BANDS = {
+    ahead: { name: "Ahead of the curve", msg: "Your habits point to a body that's aging slower than the calendar. TruAge can confirm it, and show you how to keep it that way." },
+    ontrack: { name: "On track", msg: "You're aging about on schedule. A few changes could turn back the clock." },
+    faster: { name: "Aging faster", msg: "Your answers suggest your body may be aging faster than it should. The good news: most of what's adding years can be changed." },
+    significant: { name: "Significant gap", msg: "Several factors may be adding years. A doctor-led plan with real lab data is the fastest way to close the gap." }
+  };
+
+  var app = document.getElementById("app");
+  var a = {};   // memory only: never written to storage, cookies or the page address
+  var step = 0;
+
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === "onclick") node.addEventListener("click", attrs[k]);
+      else if (k === "text") node.textContent = attrs[k];
+      else node.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c) node.appendChild(c); });
+    return node;
+  }
+
+  function show(children) {
+    app.replaceChildren.apply(app, children.filter(Boolean));
+    var h = app.querySelector("h1, h2");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    window.scrollTo(0, 0);
+  }
+
+  function intro() {
+    a = {};
+    step = 0;
+    show([
+      el("h1", { text: "How old is your body, really?" }),
+      el("p", { text: "Take the 90-second estimate. See an estimated biological age based on lifestyle factors linked to aging." }),
+      el("button", { class: "btn full", type: "button", text: "Start the estimate", onclick: function () { question(); } })
+    ]);
+  }
+
+  function underage() {
+    a = {};
+    show([
+      el("h2", { text: "Thanks for your interest" }),
+      el("p", { text: "This estimator is only for adults 18 and older. Nothing you entered has been saved or sent." })
+    ]);
+  }
+
+  function next() { step++; if (step >= STEPS.length) handoff(); else question(); }
+
+  function frame(title, body) {
+    var bar = el("div", { class: "progress" }, [el("span", {})]);
+    bar.firstChild.style.width = Math.round((step / STEPS.length) * 100) + "%";
+    show([
+      bar,
+      el("p", { class: "muted", text: "Question " + (step + 1) + " of " + STEPS.length }),
+      el("h2", { text: title })
+    ].concat(body, [
+      el("button", { type: "button", class: "link", text: "Back", onclick: function () { if (step === 0) return intro(); step--; question(); } })
+    ]));
+  }
+
+  function choices(id, title, labels) {
+    frame(title, [el("div", { class: "opts" }, labels.map(function (label, i) {
+      return el("button", { type: "button", class: "opt" + (a[id] === i + 1 ? " on" : ""), text: label, onclick: function () { a[id] = i + 1; next(); } });
+    }))]);
+  }
+
+  // fields: [{ label, min, max, value }]. done(values) runs once every value is a whole or decimal number in range.
+  function numbers(title, hint, fields, done) {
+    var error = el("p", { class: "error", role: "alert" });
+    var inputs = fields.map(function (f) {
+      var input = el("input", { type: "number", inputmode: "decimal", min: f.min, max: f.max, step: "any" });
+      if (f.value !== undefined) input.value = f.value;
+      return input;
+    });
+    var form = el("form", { novalidate: "" }, [
+      el("div", { class: "fields" }, fields.map(function (f, i) { return el("label", { text: f.label }, [inputs[i]]); })),
+      error,
+      el("button", { type: "submit", class: "btn full", text: "Next" })
+    ]);
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var values = inputs.map(function (n) { return n.value === "" ? NaN : Number(n.value); });
+      done(values, function (message) { error.textContent = message; });
+    });
+    frame(title, [hint ? el("p", { class: "muted", text: hint }) : null, form]);
+    inputs[0].focus({ preventScroll: true });
+  }
+
+  function question() {
+    var id = STEPS[step];
+    if (id === "ba_age") {
+      return numbers("How old are you?", "", [{ label: "Age in years", min: 18, max: 85, value: a.ba_age }], function (v, fail) {
+        if (v[0] > 0 && v[0] < 18) return underage();
+        if (!(v[0] >= 18 && v[0] <= 85)) return fail("Please enter an age from 18 to 85.");
+        a.ba_age = Math.floor(v[0]); next();
+      });
+    }
+    if (id === "ba_sex") return choices("ba_sex", "Biological sex", ["Male", "Female"]);
+    if (id === "ba_height") {
+      return numbers("How tall are you?", "", [
+        { label: "Feet", min: 4, max: 7, value: a.ba_height ? Math.floor(a.ba_height / 12) : undefined },
+        { label: "Inches", min: 0, max: 11, value: a.ba_height ? a.ba_height % 12 : undefined }
+      ], function (v, fail) {
+        var inches = isNaN(v[1]) ? 0 : v[1];
+        if (!(v[0] >= 4 && v[0] <= 7 && inches >= 0 && inches < 12)) return fail("Please enter your height in feet and inches.");
+        a.ba_height = v[0] * 12 + inches; next();
+      });
+    }
+    if (id === "ba_waist") {
+      return numbers("What is your waist measurement at the belly button?", "Use a soft tape measure, in inches.", [{ label: "Inches", min: 18, max: 90, value: a.ba_waist }], function (v, fail) {
+        if (!(v[0] >= 18 && v[0] <= 90)) return fail("Please enter a waist measurement from 18 to 90 inches.");
+        a.ba_waist = v[0]; next();
+      });
+    }
+    if (B[id]) return choices(id, B[id].text, B[id].opts.map(function (o) { return o[0]; }));
+    return choices(id, C[id].text, C[id].opts);
+  }
+
+  function waistYears() {
+    // The bands are given to two decimals, so compare the ratio rounded the same way.
+    var ratio = Math.round((a.ba_waist / a.ba_height) * 100) / 100;
+    if (ratio < 0.50) return -1;
+    if (ratio <= 0.54) return 0;
+    if (ratio <= 0.59) return 1;
+    return 3;
+  }
+
+  function result() {
+    var years = {};
+    var sum = 0;
+    TIE_ORDER.forEach(function (id) {
+      years[id] = id === "b8" ? waistYears() : B[id].opts[a[id] - 1][1];
+      sum += years[id];
+    });
+    var gap = Math.min(15, Math.max(-10, sum));
+    var est = Math.max(18, a.ba_age + gap);
+    var band = gap <= -3 ? "ahead" : gap <= 2 ? "ontrack" : gap <= 7 ? "faster" : "significant";
+    var top = TIE_ORDER.filter(function (id) { return years[id] > 0; })
+      .sort(function (x, y) { return years[y] - years[x] || TIE_ORDER.indexOf(x) - TIE_ORDER.indexOf(y); })
+      .slice(0, 3);
+    var routed = top.filter(function (id) { return ROUTE_OF[id]; })[0];
+    var route = routed ? ROUTE_OF[routed] : "longevity";
+    var tier = "warm";
+    if (a.c3 === 3) tier = "cold";
+    else if (gap >= 3 && a.ba_age >= 35 && a.c3 === 1) tier = "hot";
+    return { gap: gap, est: est, band: band, top: top, route: route, tier: tier };
+  }
+
+  // The values Jotform receives: numbers and codes only, no question or answer text.
+  function formParams(r) {
+    var p = new URLSearchParams();
+    STEPS.forEach(function (id) { p.set(id === "ba_waist" ? "ba_waist" : id, a[id]); });
+    p.set("b8", waistCode());
+    p.set("ba_est", r.est);
+    p.set("ba_gap", r.gap);
+    p.set("ba_band", r.band);
+    p.set("ba_top", r.top.join(","));
+    p.set("route", r.route);
+    p.set("tier", r.tier);
+    p.set("source", "bio-age");
+    var utm = new URLSearchParams(window.location.search);
+    ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) { if (utm.get(k)) p.set(k, utm.get(k)); });
+    return p;
+  }
+
+  function waistCode() { return { "-1": 1, "0": 2, "1": 3, "3": 4 }[String(waistYears())]; }
+
+  function handoff() {
+    var r = result();
+    var children = [el("h2", { text: "Your biological age estimate is ready. Where should we send it?" })];
+    if (JOTFORM_URL) {
+      var origin = new URL(JOTFORM_URL).origin;
+      children.push(el("iframe", { title: "Where to send your estimate", referrerpolicy: "no-referrer", src: JOTFORM_URL + "?" + formParams(r).toString() }));
+      window.addEventListener("message", function onSubmit(e) {
+        if (e.origin !== origin || !e.data || e.data.action !== "submission-completed") return;
+        window.removeEventListener("message", onSubmit);
+        results(r);
+      });
+    } else {
+      children.push(
+        el("div", { class: "holder" }, [
+          el("p", { text: "OVI's secure (HIPAA) contact form goes here." }),
+          el("p", { class: "muted", text: "It collects contact details before the estimate is shown." })
+        ]),
+        el("button", { type: "button", class: "btn full", text: "Preview the results page", onclick: function () { results(r); } }),
+        el("details", {}, [
+          el("summary", { text: "For reviewers: what the form would receive" }),
+          el("p", {}, [el("code", { text: formParams(r).toString() })])
+        ])
+      );
+    }
+    show(children);
+  }
+
+  function results(r) {
+    var band = BANDS[r.band];
+    var offer = OFFERS[r.route];
+    var factors = r.top.length
+      ? r.top.map(function (id) { return el("div", { class: "rec" }, [el("strong", { text: B[id].name }), el("p", { text: B[id].tip })]); })
+      : [el("div", { class: "rec" }, [el("strong", { text: "Nothing is adding years." })])];
+
+    var include = el("input", { type: "checkbox", id: "include-numbers" });
+    var share = el("div", { class: "share" }, [
+      el("p", {}, [include, el("label", { for: "include-numbers", text: " Include my numbers" })]),
+      el("button", { type: "button", class: "btn ghost full", text: "Share my result", onclick: function () { shareCard(r, include.checked); } })
+    ]);
+
+    show([
+      el("h2", { text: "Your estimate, based on lifestyle factors linked to aging" }),
+      el("div", { class: "ages" }, [
+        el("div", {}, [el("span", { text: "Your age" }), el("b", { text: a.ba_age })]),
+        el("div", {}, [el("span", { text: "Estimated biological age" }), el("b", { text: r.est })])
+      ]),
+      el("p", { class: "band", text: band.name }),
+      el("p", { text: band.msg }),
+      el("h3", { text: r.top.length ? "What's adding the most years" : "Your factors" })
+    ].concat(factors, [
+      el("h3", { text: "Your next step" }),
+      el("p", { text: offer.text + "." }),
+      el("p", { class: "muted", text: r.band === "ahead" ? "This is an estimate. Stay ahead by finding out your real number." : "This is an estimate. Find out your real number." }),
+      el("a", { class: "btn full", href: BOOKING_URL, target: "_blank", rel: "noopener noreferrer", text: "Get your real biological age (TruAge, $799)" }),
+      offer.button ? el("a", { class: "btn ghost full", href: BOOKING_URL, target: "_blank", rel: "noopener noreferrer", text: offer.button }) : null,
+      a.c1 === 5 ? el("p", { class: "muted", text: "Ask about OVI's aesthetic and regenerative services at your consultation." }) : null,
+      share,
+      el("button", { type: "button", class: "link", text: "Start over", onclick: intro })
+    ]));
+  }
+
+  // Story-sized image (1080 x 1920). Numbers appear only when the person asks for them.
+  function shareCard(r, withNumbers) {
+    var canvas = document.createElement("canvas");
+    canvas.width = 1080; canvas.height = 1920;
+    var g = canvas.getContext("2d");
+    g.fillStyle = "#051411"; g.fillRect(0, 0, 1080, 1920);
+    var logo = document.getElementById("logo");
+    try { g.drawImage(logo, 240, 260, 600, 215); } catch (e) { /* the card still works without the logo */ }
+    g.textAlign = "center";
+    g.fillStyle = "#ffffff";
+    g.font = "600 60px Poppins, sans-serif";
+    g.fillText("I took the OVI Biological Age", 540, 700);
+    g.fillText("estimate. What's yours?", 540, 785);
+    if (withNumbers) {
+      g.font = "500 44px Poppins, sans-serif";
+      g.fillText("My age: " + a.ba_age, 540, 1000);
+      g.fillStyle = "#e6c381";
+      g.font = "700 240px Poppins, sans-serif";
+      g.fillText(String(r.est), 540, 1280);
+      g.font = "500 44px Poppins, sans-serif";
+      g.fillText("estimated biological age", 540, 1370);
+    }
+    g.fillStyle = "#e6c381";
+    g.font = "500 40px Poppins, sans-serif";
+    g.fillText("oviwellness.com/biological-age", 540, 1640);
+    canvas.toBlob(function (blob) {
+      if (!blob) return;
+      var file = new File([blob], "ovi-biological-age.png", { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file] }).catch(function () { /* the person closed the share sheet */ });
+        return;
+      }
+      var link = el("a", { href: URL.createObjectURL(blob), download: "ovi-biological-age.png" });
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    }, "image/png");
+  }
+
+  if (JOTFORM_URL) document.getElementById("review-banner").remove();
+  intro();
+})();
+</script>
+</body>
+</html>

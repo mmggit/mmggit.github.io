@@ -1,0 +1,363 @@
+{
+  "id": "iv-wellness",
+  "type": "additional",
+  "tabLabel": "IV & Wellness",
+  "href": "iv-wellness",
+  "title": "IV Hydration and Nutrient Therapy",
+  "lead": "Bypass slow stomach pills and get hydration and nutrient support delivered straight to your bloodstream.",
+  "description": "Get pure vitamins, antioxidants, and super-hydration delivered straight to your bloodstream. IV therapy can provide fluids and selected nutrients directly into the bloodstream. Clinical effects and treatment time vary by formulation and patient.",
+  "icon": "fa-tint",
+  "delay": "-5s",
+  "features": [
+    "Hydration & nutrient support",
+    "Nutrient support",
+    "Delivered directly into the bloodstream",
+    "Relax in our luxury medical suite"
+  ],
+  "image": "",
+  "ctaText": "Book Your Doctor Consultation",
+  "pageTitle": "IV Therapy & Myers' Cocktail in St. Petersburg, FL | OVI Wellness",
+  "pageDescription": "Doctor-guided IV vitamin therapy in St. Petersburg, FL: Myers' Cocktail, glutathione and vitamin shots, with a medical screening first.",
+  "heroHeadline": "Hydration &<br><span class=\"text-primary\">Nutrient Support</span>",
+  "heroTitle": "IV Vitamin Therapy in St. Petersburg, FL",
+  "heroSubheadline": "Prescription IV Drips, physician-led and overseen by a board-certified doctor in St. Petersburg, FL.",
+  "heroCTA": "Book Your Doctor Call Today",
+  "quiz": {
+    "badge": "Quick 1-Minute Assessment",
+    "headline": "Find Your Best IV Drip Plan",
+    "subheadline": "Answer 3 quick questions so our doctors can help you pick the right plan.",
+    "step1": {
+      "question": "What is your main goal today?",
+      "sub": "Pick what you want to fix first.",
+      "options": [
+        {
+          "value": "energy",
+          "icon": "fa-bolt",
+          "title": "Energy & Mental Clarity",
+          "desc": "Want to turn off brain fog, tiredness, and afternoon crashes."
+        },
+        {
+          "value": "recovery",
+          "icon": "fa-first-aid",
+          "title": "Fast Athletic Recovery",
+          "desc": "Bounce back quickly from intense workouts or physical stress."
+        },
+        {
+          "value": "immunity",
+          "icon": "fa-shield-alt",
+          "title": "Immune Boost Shield",
+          "desc": "Feeling run down, traveling, or wanting super illness defense."
+        }
+      ]
+    },
+    "step2": {
+      "question": "Have you tried IV vitamin drips before?",
+      "sub": "Helps our doctor guide your infusion dose.",
+      "options": [
+        {
+          "value": "first",
+          "icon": "fa-star",
+          "title": "First Time",
+          "desc": "I am new to IV vitamin therapy."
+        },
+        {
+          "value": "regular",
+          "icon": "fa-sync",
+          "title": "Yes, I Have",
+          "desc": "I get IV drips as part of my routine."
+        }
+      ]
+    },
+    "step3": {
+      "question": "Would you like a Glutathione detox booster?",
+      "sub": "Glutathione is our top antioxidant push for deep detox and cell defense.",
+      "options": [
+        {
+          "value": "yes",
+          "icon": "fa-brain",
+          "title": "Yes, Add Glutathione",
+          "desc": "Want deep detox, antioxidant power, and cell protection."
+        },
+        {
+          "value": "no",
+          "icon": "fa-times",
+          "title": "Standard Drip",
+          "desc": "Just need standard vitamins, minerals, and hydration."
+        }
+      ]
+    },
+    "protocols": {
+      "energy": {
+        "tag": "Recommended Energy Drip",
+        "name": "The Total Energy & Brain Reset",
+        "peptides": "Prescription Myers' Cocktail + B-Complex + Glutathione",
+        "icon": "fa-bolt",
+        "desc": "A doctor-prescribed IV option with vitamins and minerals delivered through a vein, which your provider may consider for hydration and nutrient support.",
+        "goalModifiers": {
+          "yes": "Includes high-dose B-Complex and Glutathione push for maximum energy and mental focus.",
+          "no": "Loaded with B-Complex, Vitamin C, and electrolytes for clean, lasting daily energy."
+        },
+        "social": "Results vary by patient."
+      },
+      "recovery": {
+        "tag": "Athletic & Detox Drip",
+        "name": "The Recovery & Hydration Support Plan",
+        "peptides": "Prescription Glutathione + Amino Acids + Electrolytes",
+        "icon": "fa-first-aid",
+        "desc": "IV hydration with amino acids and electrolytes that your provider may consider for hydration and recovery support.",
+        "goalModifiers": {
+          "yes": "Your provider may discuss adding glutathione. Evidence for glutathione IVs in healthy adults is limited.",
+          "no": "Amino acids and electrolytes for hydration and recovery support."
+        },
+        "social": "114 local athletes and active patients run this recovery drip."
+      },
+      "immunity": {
+        "tag": "Immune Shield Drip",
+        "name": "The Super Immune Defense Drip",
+        "peptides": "High-Dose Vitamin C + Zinc + Myers' Cocktail",
+        "icon": "fa-shield-alt",
+        "desc": "Vitamin C and minerals your provider may consider for nutrient support. IV vitamins do not prevent or treat illness.",
+        "goalModifiers": {
+          "yes": "Combines Vitamin C with immune-support nutrients, when your provider finds it appropriate.",
+          "no": "Vitamin C and zinc, if your provider finds it appropriate."
+        },
+        "social": "95 patients choose this immune shield when feeling run down."
+      }
+    },
+    "timelineMap": {
+      "first": "45 minutes (Typical session length)",
+      "regular": "2–4 weeks (Cumulative vitality plan)"
+    }
+  },
+  "eligibility": {
+    "badge": "Who Is This For?",
+    "headline": "Are You a Candidate for IV Care?",
+    "intro": "IV therapy delivers vitamins, minerals and fluids directly into the bloodstream under the supervision of licensed doctors. Whether it is appropriate for you is decided after a health review. Results vary.",
+    "note": "Questions about candidacy? Our medical team will guide you during your consultation.",
+    "ctaText": "Call Us Now to Check Candidacy",
+    "items": [
+      {
+        "label": "Tired & Brain Fog",
+        "detail": "Adults struggling with midday crashes, slow mornings, or poor sleep."
+      },
+      {
+        "label": "Active Athletes",
+        "detail": "People interested in hydration support after workouts."
+      },
+      {
+        "label": "Frequent Travelers",
+        "detail": "Anyone fighting jet lag, dry air, or travel bugs from flying."
+      },
+      {
+        "label": "Immune Defense Needed",
+        "detail": "People interested in nutrient support during travel or cold season."
+      },
+      {
+        "label": "Ready for Doctor Care",
+        "detail": "Looking for doctor-prescribed vitamin infusions in a comfortable clinic suite."
+      }
+    ]
+  },
+  "protocols": {
+    "badge": "Prescription Options",
+    "sectionHeadline": "Simple Doctor-Guided Treatments",
+    "sectionSubheadline": "Doctor-prescribed IV infusions tailored to your body in a luxury medical suite.",
+    "items": [
+      {
+        "icon": "fa-shield-virus",
+        "name": "High-Dose Vitamin C Infusion",
+        "tag": "Immune Defense",
+        "description": "Doctor-prescribed high-dose Vitamin C infusion, when clinically appropriate."
+      },
+      {
+        "icon": "fa-star",
+        "name": "Glutathione Push",
+        "tag": "Master Antioxidant",
+        "description": "Intravenous glutathione, an antioxidant the body makes, when clinically appropriate. Glutathione given by IV is generally compounded and not FDA-approved."
+      },
+      {
+        "icon": "fa-tint",
+        "name": "Myers' Cocktail Drip",
+        "tag": "Most Popular",
+        "description": "A commonly used IV drip with Magnesium, B-Vitamins, Vitamin C, and Calcium for hydration and nutrient support."
+      },
+      {
+        "icon": "fa-dumbbell",
+        "name": "Athletic Recovery Drip",
+        "tag": "Muscle Rebound",
+        "description": "Amino acids and electrolytes for hydration and recovery support after exercise."
+      },
+      {
+        "icon": "fa-shield-alt",
+        "name": "Immune Fortification Drip",
+        "tag": "Illness Shield",
+        "description": "High-dose Vitamin C, Zinc, and B12 infusion, when clinically appropriate."
+      },
+      {
+        "icon": "fa-syringe",
+        "name": "Doctor Vitamin Shots",
+        "tag": "Short Session",
+        "description": "Quick B12 or D3 intramuscular shots when you want nutrient support without sitting for a full drip."
+      }
+    ],
+    "notice": "Compounded medications are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality before they are marketed. These products are prepared by a licensed pharmacy for individual patients when a licensed clinician determines that an FDA-approved product does not meet that patient’s specific clinical needs."
+  },
+  "science": {
+    "badge": "How It Works",
+    "headline": "How IV Therapy<br><span class=\"text-primary\">Differs From Vitamin Pills</span>",
+    "body": "When you swallow vitamin pills, your stomach breaks them down first. IV therapy delivers nutrients directly into your bloodstream, supporting hydration and nutrient levels.",
+    "bullets": [
+      "Delivered directly into the bloodstream. This does not guarantee absorption or clinical benefit.",
+      "Compounded fresh & prescribed by licensed medical doctors",
+      "Administered by registered nurses in a relaxing clinic suite"
+    ],
+    "stats": [
+      {
+        "value": "Direct",
+        "label": "Delivered into the bloodstream"
+      },
+      {
+        "value": "45m",
+        "label": "Average drip session time"
+      },
+      {
+        "value": "Monitored",
+        "label": "Licensed clinician oversight & lab monitoring"
+      },
+      {
+        "icon": "fa-user-md",
+        "label": "Licensed Provider Oversight"
+      }
+    ],
+    "cards": [
+      {
+        "icon": "fa-microscope",
+        "title": "Bypasses Stomach Breakdown",
+        "detail": "IV drips bypass digestion so nutrients enter your bloodstream directly."
+      },
+      {
+        "icon": "fa-bullseye",
+        "title": "Direct Vascular Delivery",
+        "detail": "Intravenous drips deliver nutrients directly into your bloodstream."
+      }
+    ]
+  },
+  "myths": [
+    {
+      "myth": "Does an IV drip hurt?",
+      "reality": "No. Our experienced registered nurses use tiny needles and gentle techniques so you barely feel a pinch. You can relax, read, or watch TV during your drip."
+    },
+    {
+      "myth": "Aren't oral vitamin pills enough?",
+      "reality": "No. Oral vitamins must pass through digestion first, while IV drips deliver nutrients directly into your bloodstream for hydration and nutrient support."
+    },
+    {
+      "myth": "How is IV therapy supervised?",
+      "reality": "Every drip is prescribed by a licensed doctor and administered by trained registered nurses. IV therapy carries risks, such as infection, vein irritation or allergic reaction, which your provider will discuss with you. Some formulations are compounded and are not FDA-approved."
+    }
+  ],
+  "comparison": {
+    "headline": "Doctor-Guided Care vs. Doing It Alone",
+    "subheadline": "See how doctor supervision differs from doing it alone.",
+    "ctaText": "Call Our Clinic Today",
+    "mobileStats": [
+      {
+        "icon": "fa-bolt",
+        "label": "Direct Delivery"
+      },
+      {
+        "icon": "fa-tint",
+        "label": "Full Hydration"
+      },
+      {
+        "icon": "fa-star",
+        "label": "Hydration Support"
+      },
+      {
+        "icon": "fa-shield-alt",
+        "label": "Doctor Checked"
+      }
+    ],
+    "rows": [
+      {
+        "metric": "Delivery Route",
+        "without": "Varies with digestion",
+        "with": "Delivered directly into the bloodstream"
+      },
+      {
+        "metric": "Delivery",
+        "without": "Digestion required",
+        "with": "Infused during your visit"
+      },
+      {
+        "metric": "Antioxidant Delivery",
+        "without": "Digested first",
+        "with": "Delivered intravenously"
+      },
+      {
+        "metric": "Rehydration Speed",
+        "without": "Slow drinking water",
+        "with": "Direct hydration support"
+      },
+      {
+        "metric": "Medical Oversight",
+        "without": "Unverified store pills",
+        "with": "Licensed doctor & RN care"
+      }
+    ],
+    "stacks": [
+      {
+        "name": "Vitamin & Glutathione Drip",
+        "tag": "Most Popular",
+        "compounds": "Myers' Cocktail + Glutathione Push",
+        "description": "An IV drip pairing a Myers’-style vitamin blend with glutathione, when clinically appropriate. Results vary."
+      },
+      {
+        "name": "Antioxidant & Vitamin Drip",
+        "tag": "Cell Reset",
+        "compounds": "High-Dose Vitamin C + B-Complex + Glutathione",
+        "description": "A vitamin drip paired with antioxidants, when clinically appropriate. Results vary."
+      },
+      {
+        "name": "Athletic Rebound Stack",
+        "tag": "Recovery Support",
+        "compounds": "Athletic Recovery IV + B12 Injection",
+        "description": "Amino acids, electrolytes, and B12 for hydration and recovery support."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Do I need a doctor's consultation before getting an IV drip?",
+      "answer": "Yes. All IV vitamin infusions are prescribed medical treatments. You will complete a quick health review with our licensed medical doctor so your drip can be customized to you."
+    },
+    {
+      "question": "What does the doctor-guided IV program include?",
+      "answer": "Your program includes a medical consultation, custom compounded IV vitamins prepared fresh, comfortable seating in our luxury medical suite, and professional administration by registered nurses."
+    },
+    {
+      "question": "How long does an IV drip session take?",
+      "answer": "Most standard IV vitamin drips take 30 to 45 minutes, allowing your body to absorb every drop comfortably."
+    },
+    {
+      "question": "How often should I get IV vitamin therapy?",
+      "answer": "Most wellness patients visit once or twice a month for high energy and immune health. Active athletes or those recovering from illness often get weekly drips."
+    },
+    {
+      "question": "How are IV infusions supervised?",
+      "answer": "All infusions are prescribed by licensed doctors, prepared by a pharmacy, and administered by trained registered nurses. IV therapy carries risks, and your provider will review them with you. Some formulations are compounded and are not FDA-approved."
+    },
+    {
+      "question": "How do I get started with IV therapy?",
+      "answer": "Getting started is simple! Call our clinic today at (727) 476-8966 or click 'Book Your Doctor Consultation' online. Our medical team will prepare your custom drip!"
+    },
+    {
+      "question": "Is glutathione IV therapy FDA-approved?",
+      "answer": "Glutathione given by IV or injection at wellness clinics is generally compounded by a pharmacy, and compounded drugs are not FDA-approved. Research on glutathione IVs in healthy adults is limited, so your provider reviews your history, medications and goals before recommending it and explains what to expect. Results vary."
+    }
+  ],
+  "localArea": {
+    "headline": "IV Therapy in St. Petersburg, FL",
+    "body": "<p>OVI Wellness offers IV therapy and vitamin injections at <strong>5029 Central Ave, St. Petersburg, FL 33710</strong>, in Pinellas County, after a medical screening with a licensed provider. We serve St. Petersburg, nearby Pinellas County communities and the wider Tampa Bay area.</p><p>Visits are by appointment. Call <a href=\"tel:727-476-8966\">(727) 476-8966</a> or use the booking button on this page, and see the map below for directions.</p>"
+  }
+}
