@@ -1,0 +1,20 @@
+    <!-- ===== HERO (service pages, v3 look) =====
+         Code order = visual order: <p> display slogan, then the page H1 (service + city), then the short intro.
+         Same text slots as before; only the layout changed. Location pages still use hero.html. -->
+    <link rel="stylesheet" href="/assets/css/hero-service-v3.css?v=1.5">
+    <header class="hero hero-v3">
+        <div id="particle-canvas" aria-hidden="true"></div>
+        <div class="hero-v3-photo" aria-hidden="true"></div>
+        <div class="hero-v3-shade" aria-hidden="true"></div>
+        <div class="container hero-v3-inner">
+            <span class="hero-v3-dots" aria-hidden="true"></span>
+            <div class="hero-v3-badge" data-slot="heroBadge"></div>
+            <p class="hero-display hero-v3-title" data-slot="heroHeadline"></p>
+            <h1 class="hero-subtitle hero-v3-sub" data-slot="heroTitle"></h1>
+            <p class="hero-v3-body" data-slot="heroSubheadline"></p>
+            <p class="provider-line hero-v3-provider" data-slot="providerLine"></p>
+            <div class="hero-v3-actions">
+                <a href="#consultation" class="btn cta-btn hero-v3-cta" id="empty-bg-button" data-slot="heroCTA"></a>
+            </div>
+        </div>
+    </header>

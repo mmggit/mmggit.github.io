@@ -1,0 +1,37 @@
+/* Service-page hero, v3 look (matches the homepage hero). Loaded by assets/components/hero-service.html. */
+.hero.hero-v3{--gold:#e7c481;position:relative;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;min-height:clamp(540px,44vw,760px)!important;height:auto;padding:130px 0 64px!important;color:#fff;background:#091d18;overflow:hidden;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+.hero-v3 #particle-canvas{display:none}
+.hero-v3-photo{position:absolute;top:112px;bottom:0;left:38%;right:0;background:#091d18 center/cover no-repeat;background-position:var(--fx,55%) 50%}
+.hero-v3-photo::after{content:"";position:absolute;inset:0;background:#091d1824}
+.hero-v3-shade{position:absolute;inset:0;background:linear-gradient(90deg,#091d18 36%,#091d18d6 43%,#091d1860 54%,#091d1800 68%)}
+.hero-v3-inner{position:relative;z-index:1;width:100%;max-width:1510px;margin:0 auto;padding:0 40px}
+.hero-v3-dots{position:absolute;left:40px;top:-40px;width:200px;height:200px;background:radial-gradient(circle,#ffffff40 1.5px,#0000 2px) 0 0/22px 22px;opacity:.45;pointer-events:none}
+.hero-v3-badge:empty{display:none}
+.hero.hero-v3 p.hero-v3-title{position:relative;margin:0;max-width:13em;font-size:clamp(36px,3.75vw,72px);line-height:1.12!important;font-weight:700;text-transform:uppercase;letter-spacing:0;color:#fff}
+.hero.hero-v3 p.hero-v3-title .text-primary,.hero.hero-v3 p.hero-v3-title span{color:var(--gold)!important}
+.hero.hero-v3 h1.hero-v3-sub{margin:22px 0 0;max-width:640px;font-size:clamp(17px,1.04vw,20px);font-weight:700;line-height:1.5;text-transform:none;letter-spacing:0;color:#fff}
+.hero.hero-v3 p.hero-v3-body{margin:16px 0 0;max-width:560px;font-size:16px;line-height:1.7;color:#fff;opacity:1}
+.hero.hero-v3 p.hero-v3-provider{margin:12px 0 0;max-width:560px;font-size:15px;line-height:1.6;color:#fff;opacity:.95}
+.hero.hero-v3 p.hero-v3-provider:empty{display:none}
+.hero.hero-v3 .hero-v3-provider a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.hero-v3-actions{margin-top:34px}
+.hero.hero-v3 #empty-bg-button.hero-v3-cta,.hero.hero-v3 #empty-bg-button.hero-v3-cta:visited{display:inline-flex;align-items:center;justify-content:center;min-width:282px;height:60px;padding:0 24px!important;border:0!important;border-radius:0!important;background:var(--gold)!important;color:#091d18!important;font-size:16px;font-weight:700;letter-spacing:0!important;text-transform:uppercase;text-decoration:none;box-shadow:none!important;backdrop-filter:none;transform:none!important;transition:background-color .2s}
+.hero.hero-v3 #empty-bg-button.hero-v3-cta:hover,.hero.hero-v3 #empty-bg-button.hero-v3-cta:focus,.hero.hero-v3 #empty-bg-button.hero-v3-cta:active{background:#f0d29b!important;color:#091d18!important;border:0!important;transform:none!important;box-shadow:none!important}
+/* one photo per service (1600x667 source, 900 wide for phones); --fx = horizontal focal point */
+.hero-v3[data-service="hormone-optimization"] .hero-v3-photo{--fx:46%;background-image:url(../images/home/hero-hormone-optimization-1600.jpg);background-image:image-set(url(../images/home/hero-hormone-optimization-1600.webp) type("image/webp"),url(../images/home/hero-hormone-optimization-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="glp-1therapies"] .hero-v3-photo{--fx:52%;background-image:url(../images/home/hero-glp-1therapies-1600.jpg);background-image:image-set(url(../images/home/hero-glp-1therapies-1600.webp) type("image/webp"),url(../images/home/hero-glp-1therapies-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="peptides"] .hero-v3-photo{--fx:48%;background-image:url(../images/home/hero-peptides-1600.jpg);background-image:image-set(url(../images/home/hero-peptides-1600.webp) type("image/webp"),url(../images/home/hero-peptides-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="iv-wellness"] .hero-v3-photo{--fx:55%;background-image:url(../images/home/hero-iv-wellness-1600.jpg);background-image:image-set(url(../images/home/hero-iv-wellness-1600.webp) type("image/webp"),url(../images/home/hero-iv-wellness-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="regenerative-medicine"] .hero-v3-photo{--fx:45%;background-image:url(../images/home/hero-regenerative-medicine-1600.jpg);background-image:image-set(url(../images/home/hero-regenerative-medicine-1600.webp) type("image/webp"),url(../images/home/hero-regenerative-medicine-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="sexual-wellness"] .hero-v3-photo{--fx:55%;background-image:url(../images/home/hero-sexual-wellness-1600.jpg);background-image:image-set(url(../images/home/hero-sexual-wellness-1600.webp) type("image/webp"),url(../images/home/hero-sexual-wellness-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="detox"] .hero-v3-photo{--fx:55%;background-image:url(../images/home/hero-detox-1600.jpg);background-image:image-set(url(../images/home/hero-detox-1600.webp) type("image/webp"),url(../images/home/hero-detox-1600.jpg) type("image/jpeg"))}
+.hero-v3[data-service="advanced-labs"] .hero-v3-photo{--fx:55%;background-image:url(../images/home/hero-advanced-labs-1600.jpg);background-image:image-set(url(../images/home/hero-advanced-labs-1600.webp) type("image/webp"),url(../images/home/hero-advanced-labs-1600.jpg) type("image/jpeg"))}
+@media (max-width:991px){
+  /* phones/tablets: photo as a banner under the header, fading into the dark text block below */
+  .hero.hero-v3{display:block;padding:93px 0 40px!important;min-height:0!important}
+  .hero-v3-photo{position:relative;top:auto;bottom:auto;left:auto;right:auto;height:clamp(210px,58vw,340px);background-position:var(--fx,55%) 30%}
+  .hero-v3-photo::after{background:linear-gradient(180deg,#091d1800 0%,#091d1800 45%,#091d18bf 80%,#091d18 100%)}
+  .hero-v3-shade,.hero-v3-dots{display:none}
+  .hero-v3-inner{padding:0 24px;margin-top:-34px}
+  .hero.hero-v3 #empty-bg-button.hero-v3-cta{width:100%;min-width:0}
+}
